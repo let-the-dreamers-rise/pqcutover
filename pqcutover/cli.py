@@ -55,7 +55,7 @@ def cmd_fix(a):
         for f in sorted({k.path for k in kex.scan_path(root)}):
             fp = os.path.join(root, f) if os.path.isdir(root) else f
             t = open(fp).read()
-            nt, n = fix.fix_kex_file(f, t)
+            nt, n = fix.fix_kex_file(f, t, root=root if os.path.isdir(root) else None, assume_openssl35=a.assume_openssl35)
             if n:
                 open(fp, "w").write(nt)
                 changed.append({"file": f, "kind": "kex", "changes": n})
@@ -101,7 +101,7 @@ def main(argv=None):
     ap.add_argument("--version", action="version", version=__version__)
     sp = ap.add_subparsers(dest="cmd", required=True)
     s = sp.add_parser("scan"); s.add_argument("path"); s.add_argument("--json"); s.add_argument("--cbom"); s.add_argument("--sarif"); s.add_argument("--fail-on", action="store_true"); s.set_defaults(f=cmd_scan)
-    f = sp.add_parser("fix"); f.add_argument("path"); f.add_argument("--kex", action="store_true"); f.add_argument("--pins", action="store_true"); f.add_argument("--include-review", action="store_true"); f.add_argument("--agility", action="store_true", help="move hardcoded group lists into a policy file (Go)"); f.set_defaults(f=cmd_fix)
+    f = sp.add_parser("fix"); f.add_argument("path"); f.add_argument("--kex", action="store_true"); f.add_argument("--pins", action="store_true"); f.add_argument("--include-review", action="store_true"); f.add_argument("--assume-openssl35", action="store_true", help="also edit OpenSSL-based configs (nginx/apache/haproxy/node/java); only if the runtime is OpenSSL >= 3.5 / JDK 27"); f.add_argument("--agility", action="store_true", help="move hardcoded group lists into a policy file (Go)"); f.set_defaults(f=cmd_fix)
     c = sp.add_parser("chain"); c.add_argument("host"); c.set_defaults(f=cmd_chain)
     l = sp.add_parser("lookup", help="identify a pin (base64 or hex SPKI SHA-256)"); l.add_argument("value"); l.set_defaults(f=cmd_lookup)
     a = ap.parse_args(argv)

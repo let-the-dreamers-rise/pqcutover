@@ -27,7 +27,9 @@ def test_okhttp_p256_only_breaks():
 
 
 def test_partial_and_review():
-    assert one(f'pins = ["{WE1}", "{R4}"]', "a.ts").verdict == "partial"
+    # GTS pauses ECDSA issuance: WE1 + R4 without GTS Root R1 still breaks
+    assert one(f'pins = ["{WE1}", "{R4}"]', "a.ts").verdict == "breaks"
+    assert one(f'pins = ["{ARCA3}", "9+ze1cZgR9KO1kZrVDxA4HQ6voHRCSVNz4RdTCx4U8U="]', "a.ts").verdict == "partial"
     assert one(f'// pin-set\npins = ["sha256/{WE1}",\n "sha256/{LEAF}"]', "a.ts").verdict == "review"
 
 

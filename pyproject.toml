@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqcutover"
+version = "0.1.0"
+description = "Find hardcoded classical crypto that breaks or blocks the post-quantum cutover (P-256 CA pins, classical-only TLS group lists), fix it with tested PRs, and move the choices into a policy file."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = ["cryptography>=42"]
+
+[project.scripts]
+pqcutover = "pqcutover.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pqcutover*"]
+
+[tool.setuptools.package-data]
+pqcutover = ["data/*.json", "agility/go/*.tmpl"]

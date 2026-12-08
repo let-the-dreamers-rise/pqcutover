@@ -47,6 +47,7 @@ class PinSet:
     hosts: List[str]
     verdict: str = ""
     reason: str = ""
+    context: str = "code"
 
     def ca_pins(self):
         return [p for p in self.pins if p.key]
@@ -143,10 +144,31 @@ def scan_text(path, text):
         win = "\n".join(lines[max(0, s - 15):e + 5])
         same_line = sorted({m.group(1).lower() for p in g for m in [HOST_RE.search(lines[p.line - 1])] if m})
         hosts = same_line or sorted({h.lower() for h in HOST_RE.findall(win) if not h.lower().endswith((".kt", ".java", ".swift", ".go", ".ts", ".js"))})[:12]
-        ps = PinSet(path=path, start=s, end=e, pins=g, hosts=hosts)
+        ps = PinSet(path=path, start=s, end=e, pins=g, hosts=hosts, context=context_of(path))
+        ps._file_pems = text.count("BEGIN CERTIFICATE")
         classify(ps)
         sets.append(ps)
     return sets
+
+
+# Documented near-term plans of CA operators whose P-256 CAs are pinned in the wild.
+OPERATOR_PLANS = {
+    "Google Trust Services LLC": {
+        # keys in GTS's RSA chains: GTS Root R1, its cross-signer GlobalSign Root CA, WR1-WR5
+        "must_have_any": {"hxqRlPTu1bMS/0DITB1SSu0vd4u/8l8TjPgfaAp63Gc=", "K87oWBWM9UZfyddvDfoxL+8lpNyoUB2ptGtn0fv6G2Q=",
+                          "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=", "YPtHaftLw6/0vnc2BnNKGF54xiCA28WFcccjkA4ypCM=",
+                          "OdSlmQD9NWJh4EbcOHBxkhygPwNSwA9Q91eounfbcoE=", "hZe1OerqJ1Pnq6F4N0gVjjpHqm037Ndf4aLLVpZZdAE=",
+                          "/RoweMyX8j8/fAaaeAIwzhWXigZDrh/J2BBJaHrjX90="},
+        "note": "GTS will revoke all P-256 intermediates within 90 days of 2026-12-03 and has paused ECDSA issuance until P-384 intermediates exist, so near-term chains are RSA under GTS Root R1 (developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults)",
+    },
+}
+
+
+NONPROD = re.compile(r"(^|/)(tests?|__tests__|testdata|fixtures?|examples?|samples?|docs?|spec|mocks?|golden|\.agents|skills)(/|$)|\.md$|_test\.go$|\.test\.[jt]sx?$|Test\.(kt|java|swift)$", re.I)
+
+
+def context_of(path):
+    return "test/docs" if NONPROD.search(path) else "code"
 
 
 def classify(ps: PinSet):
@@ -155,7 +177,8 @@ def classify(ps: PinSet):
     p256 = {p.value for p in ca if p.key == "EC-P256"}
     other = distinct_ca - p256
     unknown = {p.value for p in ps.unknown_pins()}
-    if len(distinct_ca) >= CATALOG_MIN or CATALOG_NAMES.search(os.path.basename(ps.path)):
+    pem = sum(1 for p in ps.pins if p.form == "pem")
+    if len(distinct_ca) >= CATALOG_MIN or CATALOG_NAMES.search(os.path.basename(ps.path)) or getattr(ps, "_file_pems", 0) >= 10:
         ps.verdict, ps.reason = "catalog", "list of CA keys (trust store / hash catalog), not a pin set"
     elif p256 and not other and not unknown:
         ps.verdict = "breaks"
@@ -163,6 +186,9 @@ def classify(ps: PinSet):
     elif p256 and not other and unknown:
         ps.verdict = "review"
         ps.reason = "all CA pins are P-256; the other %d pin(s) are not public CA keys (leaf or private CA?), so the set survives only if those keys are kept" % len(unknown)
+    elif p256 and other and _operator_gap(ps, distinct_ca | unknown):
+        ps.verdict = "breaks"
+        ps.reason = _operator_gap(ps, distinct_ca | unknown)
     elif p256 and other:
         ps.verdict = "partial"
         ps.reason = "%d of %d CA pins are P-256; survives only if the new chain contains one of the non-P-256 pinned keys" % (len(p256), len(distinct_ca))
@@ -170,6 +196,19 @@ def classify(ps: PinSet):
         ps.verdict = "ok"
         ps.reason = "no P-256 CA keys pinned"
     return ps
+
+
+def _operator_gap(ps, values):
+    for p in ps.ca_pins():
+        if p.key != "EC-P256":
+            continue
+        for o in p.owners:
+            if o == "Google Trust Services LLC" and not any(re.fullmatch(r"WE\d|GTS .*", n) for n in p.names):
+                continue
+            plan = OPERATOR_PLANS.get(o)
+            if plan and not (plan["must_have_any"] & values):
+                return "pins %s's P-256 CA but none of the keys its near-term chains use: %s" % (o, plan["note"])
+    return ""
 
 
 def scan_path(root, include_vendor=False):

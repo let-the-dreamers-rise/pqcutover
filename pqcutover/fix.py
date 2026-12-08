@@ -38,11 +38,29 @@ def _prepend_list(rule, g):
     return None
 
 
-def fix_kex_file(path, text):
-    """Return (new_text, n_changes)."""
+def go_version_ok(root, path):
+    """True if the nearest go.mod declares go >= 1.24 (X25519MLKEM768 exists and is default)."""
+    d = os.path.dirname(os.path.join(root, path))
+    while True:
+        gm = os.path.join(d, "go.mod")
+        if os.path.exists(gm):
+            m = re.search(r"^go\s+1\.(\d+)", open(gm).read(), re.M)
+            return bool(m) and int(m.group(1)) >= 24
+        if os.path.abspath(d) == os.path.abspath(root) or d in ("", "/"):
+            return False
+        d = os.path.dirname(d)
+
+
+def fix_kex_file(path, text, root=None, assume_openssl35=False):
+    """Return (new_text, n_changes). Go sites are fixed only when go.mod says go >= 1.24;
+    OpenSSL-based configs only with assume_openssl35 (older OpenSSL rejects unknown group names)."""
     n = 0
     for rid, fre, pat, _fix, _req in kex.RULES:
         if not re.search(fre, path, re.I) or rid == "python-set_ecdh_curve":
+            continue
+        if rid == "go-curvepreferences" and root is not None and not go_version_ok(root, path):
+            continue
+        if rid != "go-curvepreferences" and root is not None and not assume_openssl35:
             continue
 
         def sub(m):

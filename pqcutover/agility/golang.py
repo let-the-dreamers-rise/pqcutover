@@ -38,6 +38,9 @@ def add_import(text, imp):
 
 
 def install(root, add_hybrid=True, pkg_dir="internal/cryptopolicy"):
+    from ..fix import go_version_ok
+    if not go_version_ok(root, "go.mod"):
+        return {"edits": [], "profiles": {}, "skipped": "go.mod declares go < 1.24"}
     mod = module_path(root)
     profiles, edits = {}, []
     for f in sorted({k.path for k in kex.scan_path(root) if k.rule == "go-curvepreferences"} |
