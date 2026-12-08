@@ -1,0 +1,3186 @@
+[
+ [
+  "+75kUEGD589mEpNjiQnoCeQPpBYDqWPrDlC3xwJuUtM=",
+  "fbbe64504183e7cf661293638909e809e40fa41603a963eb0e50b7c7026e52d3",
+  [
+   "Aliyun ECC TLS DV G1"
+  ],
+  true
+ ],
+ [
+  "+8mGUcqBvYAxvPfubMrZ8drOCEqXUjhfIWvJFNXLqY4=",
+  "fbc98651ca81bd8031bcf7ee6ccad9f1dace084a9752385f216bc914d5cba98e",
+  [
+   "cnWebTrust ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "+LzEIL7aV9AxT33zv7mxf3Hp6LW7QKFvzUQwEfhCKkE=",
+  "f8bcc420beda57d0314f7df3bfb9b17f71e9e8b5bb40a16fcd443011f8422a41",
+  [
+   "Amazon ECDSA 256 S20"
+  ],
+  true
+ ],
+ [
+  "+OTJ6M1upuT7uMaCSaNjlP/D0AMYrqjwUWCEue0H24E=",
+  "f8e4c9e8cd6ea6e4fbb8c68249a36394ffc3d00318aea8f0516084b9ed07db81",
+  [
+   "eMudhra ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "+SivwIIZZ5XMDBPpRysjqX4hUVcsx0NmbrShcxjja6k=",
+  "f928afc082196795cc0c13e9472b23a97e2151572cc743666eb4a17318e36ba9",
+  [
+   "ZwTrus ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "+Sujn0xDFYDAaTVhaiWiwvl/6aG2N8ibMJhT/qm+w5U=",
+  "f92ba39f4c431580c06935616a25a2c2f97fe9a1b637c89b309853fea9bec395",
+  [
+   "Genious Communications ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "+iSs/1O/biy/0c0nXxdAJJKe4jDCWam1eQs+GklMUgI=",
+  "fa24acff53bf6e2cbfd1cd275f174024929ee230c259a9b5790b3e1a494c5202",
+  [
+   "CertCloud ECC TLS CA"
+  ],
+  true
+ ],
+ [
+  "+orpYE2E52U2/GRvH4NTBMqU6WeiGaMHjrIRWT8JypY=",
+  "fa8ae9604d84e76536fc646f1f835304ca94e967a219a3078eb211593f09ca96",
+  [
+   "USERTrust ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "+qTsUtnyJHtSxv5x6fVVKKX0J66nB0aZ0q1L8oEhcGI=",
+  "faa4ec52d9f2247b52c6fe71e9f55528a5f427aea7074699d2ad4bf281217062",
+  [
+   "sslTrus ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "/CWqdR86zoPPvghEwZkVUa7kIb6kOzKKCpYrOyR6fDI=",
+  "fc25aa751f3ace83cfbe0844c1991551aee421bea43b328a0a962b3b247a7c32",
+  [
+   "Certera EV SSL CA - ECC"
+  ],
+  true
+ ],
+ [
+  "/E4OWM1It5EGPdb8mrqad2xJL7i/+r8fvlJCYaFSPu8=",
+  "fc4e0e58cd48b791063dd6fc9aba9a776c492fb8bffabf1fbe524261a1523eef",
+  [
+   "Sectigo Qualified Website Authentication CA Natural E35"
+  ],
+  true
+ ],
+ [
+  "/fNfZ1t3T83OiGnI63N/nf9v5CGZhdrLS6hulZCq0Dw=",
+  "fdf35f675b774fcdce8869c8eb737f9dff6fe4219985dacb4ba86e9590aad03c",
+  [
+   "E-SAFER DOMAIN SSL ECC CA  [Run by the Issuer]"
+  ],
+  true
+ ],
+ [
+  "/qtmwSZOthpABtWQvhKMSgfdLb+s9EZniwrA6PQnj3o=",
+  "feab66c1264eb61a4006d590be128c4a07dd2dbfacf446678b0ac0e8f4278f7a",
+  [
+   "cnTrus Client - ECC"
+  ],
+  true
+ ],
+ [
+  "0X6VmdrWHEWUjp73ie3Z62TBt4a87fmECXCvNrFUprI=",
+  "d17e9599dad61c45948e9ef789edd9eb64c1b786bcedf9840970af36b154a6b2",
+  [
+   "iTrust ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "0dJZS0XpXAP9EPdQcU6sdSVE8gQj1YnY+X4H+exCnC0=",
+  "d1d2594b45e95c03fd10f750714eac752544f20423d589d8f97e07f9ec429c2d",
+  [
+   "Thawte ECC CN CA G2"
+  ],
+  true
+ ],
+ [
+  "1HQMDDnSqDL0tpdcG8clkDld+Q3MZVtyPPWXsVToAfA=",
+  "d4740c0c39d2a832f4b6975c1bc72590395df90dcc655b723cf597b154e801f0",
+  [
+   "TRUSTCERT TECNOLOGIA E SERVICOS EM CERTIFICACAO ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "1Jbov9prjutcQNPZVRVM1JeO0LNz/OjpZgNepJjJB48=",
+  "d496e8bfda6b8eeb5c40d3d955154cd4978ed0b373fce8e966035ea498c9078f",
+  [
+   "sslTrus ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "1Mpue8qB6gEzwG3fbKc1IdTydXsa+PS26DWSlP08NHA=",
+  "d4ca6e7bca81ea0133c06ddf6ca73521d4f2757b1af8f4b6e8359294fd3c3470",
+  [
+   "eMudhra ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "1cqz0JJYdVUqvZUaW4P8qx8yIL49CzeX5G4oCYvH4Rk=",
+  "d5cab3d0925875552abd951a5b83fcab1f3220be3d0b3797e46e28098bc7e119",
+  [
+   "GENIOUS ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "1mRo0q8qO+s09sMELvLhESKttBUb8amQbu4K3jj4f9s=",
+  "d66468d2af2a3beb34f6c3042ef2e11122adb4151bf1a9906eee0ade38f87fdb",
+  [
+   "ZoTrus ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "1mntplQ3IQAKEEMMiw1XWdsvePYy6J9KrPlhDcP4kuk=",
+  "d669eda6543721000a10430c8b0d5759db2f78f632e89f4aacf9610dc3f892e9",
+  [
+   "TLC ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "1p4Bvlzzjcq59U7nxtoaOHhtY4GctTEIrKkdGg50hLY=",
+  "d69e01be5cf38dcab9f54ee7c6da1a38786d63819cb53108aca91d1a0e7484b6",
+  [
+   "Certera OV SSL CA - ECC"
+  ],
+  true
+ ],
+ [
+  "23D8qVh9JZXJQqoXT7MFOC2j9kEpByndGYf8Wm00kkU=",
+  "db70fca9587d2595c942aa174fb305382da3f641290729dd1987fc5a6d349245",
+  [
+   "SSL2BUY EMEA ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "27O4Zhd/18oAKoYHojx2N40ZdxUC7hSU/D7DEzfjNJA=",
+  "dbb3b866177fd7ca002a8607a23c76378d19771502ee1494fc3ec31337e33490",
+  [
+   "DNSPod ECC DV"
+  ],
+  true
+ ],
+ [
+  "2NMssuhH5JflFnMKpNfoZDqlv+C0lZhqf9O7FKDzn2k=",
+  "d8d32cb2e847e497e516730aa4d7e8643aa5bfe0b495986a7fd3bb14a0f39f69",
+  [
+   "GEANT eScience Personal ECC CA 4"
+  ],
+  true
+ ],
+ [
+  "2ROzGl25CUBYj6yX8JYRIFDlj9WcMwPCGJNj8FWTDQY=",
+  "d913b31a5db90940588fac97f096112050e58fd59c3303c2189363f055930d06",
+  [
+   "Amazon ECDSA 256 S19"
+  ],
+  true
+ ],
+ [
+  "2cATHwaADT3P/xG8bHJ7q0V+q1Xpj/0m0iT6KtlODmo=",
+  "d9c0131f06800d3dcfff11bc6c727bab457eab55e98ffd26d224fa2ad94e0e6a",
+  [
+   "TrustSign ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "2e/93k3ZMkd5hB+WURSs0iPYqDfeY+hXB4RKemS8IaE=",
+  "d9effdde4dd9324779841f965114acd223d8a837de63e85707844a7a64bc21a1",
+  [
+   "FujiSSL ECC Extended Validation Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "2foXbUUoEVKfGaTlEmvOmVuXlyfrBAVV328MkIxr1y4=",
+  "d9fa176d452811529f19a4e5126bce995b979727eb040555df6f0c908c6bd72e",
+  [
+   "ZwTrus ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "2rgbkrRXysWSf/k1kOj6EDKWKuKW+YVR38ExFhGbHac=",
+  "dab81b92b457cac5927ff93590e8fa1032962ae296f98551dfc13116119b1da7",
+  [
+   "FujiSSL ECC Domain Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "2rsNDIskoyDza1fitll1XSxjHvtNBsaiF1Le5Bz7HWk=",
+  "dabb0d0c8b24a320f36b57e2b659755d2c631efb4d06c6a21752dee41cfb1d69",
+  [
+   "Corporation Service Company ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "35OGu8W/ydR1QYMMAqgraZ0PZUDnKZvraIu1mN789+c=",
+  "df9386bbc5bfc9d47541830c02a82b699d0f6540e7299beb688bb598defcf7e7",
+  [
+   "Alpiro ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "37nobizymoH2uKkdvHBEO6pLh1JwbudU2UQUU2qrTS8=",
+  "dfb9e86e2cf29a81f6b8a91dbc70443baa4b8752706ee754d94414536aab4d2f",
+  [
+   "TRUSTCERT TECNOLOGIA E SERVICOS EM CERTIFICACAO ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "393kLFfE9ROfrryNLtJE2759mBnU4x/IIbRe1WucoTo=",
+  "dfdde42c57c4f5139faebc8d2ed244dbbe7d9819d4e31fc821b45ed56b9ca13a",
+  [
+   "Verokey ECC Domain Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "3GFGMg3yja/Gu8/Fov8gNPJ7b50vsniti0/Jy+xvY9A=",
+  "dc6146320df28dafc6bbcfc5a2ff2034f27b6f9d2fb278ad8b4fc9cbec6f63d0",
+  [
+   "Thawte EV ECC CN CA G2"
+  ],
+  true
+ ],
+ [
+  "3PsEE220erQNM962HRPvvUF0XcZRdkuka0MhnitizGg=",
+  "dcfb04136db47ab40d33deb61d13efbd41745dc651764ba46b43219e2b62cc68",
+  [
+   "e-Szigno SMIME CA 2023"
+  ],
+  true
+ ],
+ [
+  "3RLQ9kWewyANm0lDd673BjAn05BvY3sYa26f6LFK/BU=",
+  "dd12d0f6459ec3200d9b494377aef7063027d3906f637b186b6e9fe8b14afc15",
+  [
+   "sslTrus ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "3TGdI2jR+PvtWXO9N84WdfCRvr5nND75u1oGBVvPEl4=",
+  "dd319d2368d1f8fbed5973bd37ce1675f091bebe67343ef9bb5a06055bcf125e",
+  [
+   "e-Szigno Class2 CA 2017"
+  ],
+  true
+ ],
+ [
+  "3UyXjiYjrNvUOYfp8OLu2PTkIolV+fC0/CEKjYqPo8U=",
+  "dd4c978e2623acdbd43987e9f0e2eed8f4e4228955f9f0b4fc210a8d8a8fa3c5",
+  [
+   "CATrust ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "3XI/2i9yaUzveumnB2CjghCDgOCbwLS6Zu1T9hcZOQM=",
+  "dd723fda2f72694cef7ae9a70760a382108380e09bc0b4ba66ed53f617193903",
+  [
+   "ZoTrus ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "3d+0QcyFRlg9HJiWt710bxm339c3rM9bxtyOysS7Sks=",
+  "dddfb441cc8546583d1c9896b7bd746f19b7dfd737accf5bc6dc8ecac4bb4a4b",
+  [
+   "cnTrus ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "3fq1AiHgm5wPjtliqEAe6Hqe/TUKwGTHlpm/w85y2o4=",
+  "ddfab50221e09b9c0f8ed962a8401ee87a9efd350ac064c79699bfc3ce72da8e",
+  [
+   "CERTDATA SSL OV ECC CA  [Run by the Issuer]"
+  ],
+  true
+ ],
+ [
+  "3zlWbOFfrA0FcXs6G3atQ0ogNS7i0++awt6n4j1NxDo=",
+  "df39566ce15fac0d05717b3a1b76ad434a20352ee2d3ef9ac2dea7e23d4dc43a",
+  [
+   "ZeroSSL ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "447EOyTQJY3PyAbUMHr+SyrdqoPSJsxpM0Nf26eUpV0=",
+  "e38ec43b24d0258dcfc806d4307afe4b2addaa83d226cc6933435fdba794a55d",
+  [
+   "DigiCert Trust Service ECC CA"
+  ],
+  true
+ ],
+ [
+  "44viFzTC+h/L+3OHRg4Rs5v4+AcpzHZvI9Tne2RDNGk=",
+  "e38be21734c2fa1fcbfb7387460e11b39bf8f80729cc766f23d4e77b64433469",
+  [
+   "Cloudflare TLS Issuing ECC CA 3"
+  ],
+  true
+ ],
+ [
+  "4AZvGJkPu2IGbtV23Ddjg3gchfybLCPCDeCuH9KOhOA=",
+  "e0066f18990fbb62066ed576dc376383781c85fc9b2c23c20de0ae1fd28e84e0",
+  [
+   "TLC ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "4AaY/wfcL1gMl5JI3i6fOGp+2SqDUmXvTU3iPR/LlE0=",
+  "e00698ff07dc2f580c979248de2e9f386a7ed92a835265ef4d4de23d1fcb944d",
+  [
+   "XinChaCha Trust ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "4NI24+9jnSyyLjt+arOtSoKLAfZATSw1qy/ed8MCRhE=",
+  "e0d236e3ef639d2cb22e3b7e6ab3ad4a828b01f6404d2c35ab2fde77c3024611",
+  [
+   "cPanel ECC Organization Validation Secure Server CA 3"
+  ],
+  true
+ ],
+ [
+  "4UHsE1oKRNnyRDb9r1JEoDJdB/2Z/iYsr5srbVeKXWE=",
+  "e141ec135a0a44d9f24436fdaf5244a0325d07fd99fe262caf9b2b6d578a5d61",
+  [
+   "XinNet ECC OV"
+  ],
+  true
+ ],
+ [
+  "4d2pGHdP5aQB3aOa2R6b2UM0oy5Bxp2lK4kDKazLTEw=",
+  "e1dda918774fe5a401dda39ad91e9bd94334a32e41c69da52b890329accb4c4c",
+  [
+   "cnTrus DV SSL - ECC"
+  ],
+  true
+ ],
+ [
+  "4ilprzeauYUkRwucZKCyuMuQcVH9en/FzR8kab23FUw=",
+  "e22969af379ab98524470b9c64a0b2b8cb907151fd7a7fc5cd1f2469bdb7154c",
+  [
+   "eMudhra ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "4k+OjCGF2i9eiNRXnoF8R79ur7yFBfD5YP1aDfRHOtM=",
+  "e24f8e8c2185da2f5e88d4579e817c47bf6eafbc8505f0f960fd5a0df4473ad3",
+  [
+   "Apple IST CA 8 - G1"
+  ],
+  true
+ ],
+ [
+  "50bRtuaHv9tJOzREo6lTRMUaxDgjt2l3KnRKwoe2KJs=",
+  "e746d1b6e687bfdb493b3444a3a95344c51ac43823b769772a744ac287b6289b",
+  [
+   "Automation Security Technology ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "51kwDIKV08C/Q8dlTFLATgEnnWE+yNuRYKn/FhIO3NQ=",
+  "e759300c8295d3c0bf43c7654c52c04e01279d613ec8db9160a9ff16120edcd4",
+  [
+   "WISeKey CertifyID Client ECC CA 1"
+  ],
+  true
+ ],
+ [
+  "5OizlTwuFA5LKHFxNOd07djxQh8ZMQjztp2VUPiUY+0=",
+  "e4e8b3953c2e140e4b28717134e774edd8f1421f193108f3b69d9550f89463ed",
+  [
+   "\u65f6\u4ee3\u4e92\u8054 ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "5dGknwL4aH1YCBF/0/vezQ/W1PB7LMa8uwCUpwjrusE=",
+  "e5d1a49f02f8687d5808117fd3fbdecd0fd6d4f07b2cc6bcbb0094a708ebbac1",
+  [
+   "\u5b9d\u5854 ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "5hUeeQGevtQx/9LReJqSkj73Yv0TUcld9s9jPFCqJqA=",
+  "e6151e79019ebed431ffd2d1789a92923ef762fd1351c95df6cf633c50aa26a0",
+  [
+   "GeoTrust ECC CN CA G2"
+  ],
+  true
+ ],
+ [
+  "60e2cMobrxpGA71ke0o4H5luzpBPZvklmqnePPA8jxs=",
+  "eb47b670ca1baf1a4603bd647b4a381f996ece904f66f9259aa9de3cf03c8f1b",
+  [
+   "e-Szigno Qualified Organization CA 2017"
+  ],
+  true
+ ],
+ [
+  "69Duo3nmlQnUEvqzlU27qTDaDY9K1yN0wfdopIs9Y7s=",
+  "ebd0eea379e69509d412fab3954dbba930da0d8f4ad72374c1f768a48b3d63bb",
+  [
+   "e-Szigno Class3 SSL CA 2017"
+  ],
+  true
+ ],
+ [
+  "6Tzp0vsyO8XO/WHN//HZkw9P3lEdvs0uF9H9ciPsXE4=",
+  "e93ce9d2fb323bc5cefd61cdfff1d9930f4fde511dbecd2e17d1fd7223ec5c4e",
+  [
+   "Trustico ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "6YBE8kK4d5J1qu1wEjyoKqzEIvyRY5HyM/NB2wKdcZo=",
+  "e98044f242b8779275aaed70123ca82aacc422fc916391f233f341db029d719a",
+  [
+   "Sectigo ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "6lJqHj6Al12YiHTPXbfLj9/MNtnpjUBiUvHLHqoVkTA=",
+  "ea526a1e3e80975d988874cf5db7cb8fdfcc36d9e98d406252f1cb1eaa159130",
+  [
+   "TrustAsia ECC EV TLS Pro CA G2"
+  ],
+  true
+ ],
+ [
+  "6u7kT7xrxhNnrWZd+YaCrq416r1ItkUUjhPRhnPNZZg=",
+  "eaeee44fbc6bc61367ad665df98682aeae35eabd48b645148e13d18673cd6598",
+  [
+   "Sectigo Public Email Protection CA E36"
+  ],
+  true
+ ],
+ [
+  "6uCYMqp6OmT4VZ6V72MUCocVXJrKp/DNCWIy7YMe9/A=",
+  "eae09832aa7a3a64f8559e95ef63140a87155c9acaa7f0cd096232ed831ef7f0",
+  [
+   "cnWebTrust EV CA - ECC"
+  ],
+  true
+ ],
+ [
+  "7Vf7C8trHobPO8HquM4LztzNi2WKG5+y2W9FghzW7HA=",
+  "ed57fb0bcb6b1e86cf3bc1eab8ce0bcedccd8b658a1b9fb2d96f45821cd6ec70",
+  [
+   "E-SAFER ORGANIZATION SMIME OV ECC CA"
+  ],
+  true
+ ],
+ [
+  "7ZXdfPfc8OcYB2GIKvO1mGzw8TPQeKMNhzcVSkgmEbs=",
+  "ed95dd7cf7dcf0e7180761882af3b5986cf0f133d078a30d8737154a482611bb",
+  [
+   "XinChaCha Trust EV CA - ECC"
+  ],
+  true
+ ],
+ [
+  "7ds1KNk3gHiDZE+zHMhKH0wvOfldhHNVm9yiuC+lHLA=",
+  "eddb3528d937807883644fb31cc84a1f4c2f39f95d8473559bdca2b82fa51cb0",
+  [
+   "DNSPod ECC OV"
+  ],
+  true
+ ],
+ [
+  "7k0rYa+qry4wDaWSSycBwDVQALkMXBvBWeWHCjNIjTA=",
+  "ee4d2b61afaaaf2e300da5924b2701c0355000b90c5c1bc159e5870a33488d30",
+  [
+   "vTrus ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "7l3LEq83uTOiu25Z+S2ntnn1tY2VhTob4m2EuUoejj4=",
+  "ee5dcb12af37b933a2bb6e59f92da7b679f5b58d95853a1be26d84b94a1e8e3e",
+  [
+   "XinNet ECC EV"
+  ],
+  true
+ ],
+ [
+  "7tz263LsnzyLyaAYJS+kTVlqRj4XgbAIZN+4ZQqSIm4=",
+  "eedcf6eb72ec9f3c8bc9a018252fa44d596a463e1781b00864dfb8650a92226e",
+  [
+   "Sectigo Public Server Authentication CA OV E40"
+  ],
+  true
+ ],
+ [
+  "7tz57vvcF4mLPHC5kUb+dwbT09hTvQJZuiNDyCG4Swc=",
+  "eedcf9eefbdc17898b3c70b99146fe7706d3d3d853bd0259ba2343c821b84b07",
+  [
+   "BitCert ECC Extended Validation Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "8+NSh2gNpP5XxhkH6OucLj37k6lQOb3AuR+C/a428jU=",
+  "f3e35287680da4fe57c61907e8eb9c2e3dfb93a95039bdc0b91f82fdae36f235",
+  [
+   "Genious Communications ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "82GvRpB/uAZ2gBlFqbv5pwS1b52FWaLFTHSLLlPtkS4=",
+  "f361af46907fb80676801945a9bbf9a704b56f9d8559a2c54c748b2e53ed912e",
+  [
+   "ISSAuth ECC DV CA"
+  ],
+  true
+ ],
+ [
+  "82IPnvnBzwu/oJWzDHlJnWQwIeTcj2KSUzH419BC6E8=",
+  "f3620f9ef9c1cf0bbfa095b30c79499d643021e4dc8f62925331f8d7d042e84f",
+  [
+   "Amazon ECDSA 256 S10"
+  ],
+  true
+ ],
+ [
+  "8HooqDIb6deYivaIrjMnbSVm5PnKzs4Mum9cD1+2Ntw=",
+  "f07a28a8321be9d7988af688ae33276d2566e4f9cacece0cba6f5c0f5fb636dc",
+  [
+   "e-Szigno OV TLS CA 2026"
+  ],
+  true
+ ],
+ [
+  "8HviuIMLNXC/yfov0useC9eyZRgvlWes8e2HPpZ8vWA=",
+  "f07be2b8830b3570bfc9fa2fd2eb1e0bd7b265182f9567acf1ed873e967cbd60",
+  [
+   "Amazon ECDSA 256 S07"
+  ],
+  true
+ ],
+ [
+  "8OVFe7aea8Jz58DI1YaYq0kntK7F4fquqS/LHwOMg5o=",
+  "f0e5457bb69e6bc273e7c0c8d58698ab4927b4aec5e1faaea92fcb1f038c839a",
+  [
+   "SSLs.com ECC OV Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "8U/3Q2XOjlBspygbt3HFvzxWcbklTeiwjAtB025Rr1I=",
+  "f14ff74365ce8e506ca7281bb771c5bf3c5671b9254de8b08c0b41d36e51af52",
+  [
+   "TrustAsia ECC DV TLS CA G3"
+  ],
+  true
+ ],
+ [
+  "8dcSZIGOkkJAXV71MH2lsFJuG8T2GkkAq3oGwdC4sHo=",
+  "f1d71264818e9242405d5ef5307da5b0526e1bc4f61a4900ab7a06c1d0b8b07a",
+  [
+   "Amazon ECDSA 256 M04"
+  ],
+  true
+ ],
+ [
+  "8k5jmL/0wKwuQVPw9sjfQsu2NL/LI1BIijqQ3z9yOUk=",
+  "f24e6398bff4c0ac2e4153f0f6c8df42cbb634bfcb2350488a3a90df3f723949",
+  [
+   "Corporation Service Company ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "8rUbchbDG5PVbsRCXu5nmJ7py5XGeNQn2MD11gSRkzQ=",
+  "f2b51b7216c31b93d56ec4425eee67989ee9cb95c678d427d8c0f5d604919334",
+  [
+   "WISeKey CertifyID Server ECC CA 1"
+  ],
+  true
+ ],
+ [
+  "8spT986C0EyVwJzC8vp+wVfQ+P7OCWkKGqbx4wPmt1M=",
+  "f2ca53f7ce82d04c95c09cc2f2fa7ec157d0f8fece09690a1aa6f1e303e6b753",
+  [
+   "Amazon ECDSA 256 S14"
+  ],
+  true
+ ],
+ [
+  "8yTz94GDQdsPOLap32XVXO3POPgCfza9BaobxcNj52Y=",
+  "f324f3f7818341db0f38b6a9df65d55cedcf38f8027f36bd05aa1bc5c363e766",
+  [
+   "Sectigo Public Server Authentication CA EV E40"
+  ],
+  true
+ ],
+ [
+  "8yZxLgpR8EbO8ANRrWKAzIzz9XdlSUgtYPkXKYUlGSY=",
+  "f326712e0a51f046cef00351ad6280cc8cf3f5776549482d60f9172985251926",
+  [
+   "WE5"
+  ],
+  true
+ ],
+ [
+  "961mseDsIKJetjdfJ0nTEen4aKBmS+wzq3+ZF1gBe0g=",
+  "f7ad66b1e0ec20a25eb6375f2749d311e9f868a0664bec33ab7f991758017b48",
+  [
+   "Valid Certificadora ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "9BS1F/mETyHRyaqwtTWxoEH83ENQd6T/EvhFLxJQsyA=",
+  "f414b517f9844f21d1c9aab0b535b1a041fcdc435077a4ff12f8452f1250b320",
+  [
+   "Omit Security ECC Organization Validation CA"
+  ],
+  true
+ ],
+ [
+  "9GuzLbKuYJTfLc0a5tEoCB3t4hR13wByaKNzxwenxpc=",
+  "f46bb32db2ae6094df2dcd1ae6d128081dede21475df007268a373c707a7c697",
+  [
+   "Amazon ECDSA 256 S09"
+  ],
+  true
+ ],
+ [
+  "9IEsy6v+cBI7ee5Y4xt277Tel65rfvCSsKBMLrGfjVI=",
+  "f4812ccbabfe70123b79ee58e31b76efb4de97ae6b7ef092b0a04c2eb19f8d52",
+  [
+   "CertCenter Enterprise ECC EV CA"
+  ],
+  true
+ ],
+ [
+  "9JEABMnN/SwMIz1lP1QSJXAr9u9DfOC/51G3sB/hgvg=",
+  "f4910004c9cdfd2c0c233d653f541225702bf6ef437ce0bfe751b7b01fe182f8",
+  [
+   "GENIOUS ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "9Mm86u4WwGKlrCcut3imyBIja3zt37WI7jdpaAucZOs=",
+  "f4c9bceaee16c062a5ac272eb778a6c812236b7ceddfb588ee3769680b9c64eb",
+  [
+   "e-Szigno Qualified Pseudonymous CA 2017"
+  ],
+  true
+ ],
+ [
+  "9YeqgGwD/UQpRCeUKPPIZnfur2zNX0ZYxExkZYz1XKQ=",
+  "f587aa806c03fd442944279428f3c86677eeaf6ccd5f4658c44c64658cf55ca4",
+  [
+   "Amazon ECDSA 256 S13"
+  ],
+  true
+ ],
+ [
+  "9ZVUzujiW7Lx1dXQY/UwBdz4qHjv0RAJ2jO/C+zHj+M=",
+  "f59554cee8e25bb2f1d5d5d063f53005dcf8a878efd11009da33bf0becc78fe3",
+  [
+   "Gehirn ECC Organization Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "9e8l3IW6zLsrE3TuLnVq4oqt+rWxYrZeqNoil05fjB0=",
+  "f5ef25dc85baccbb2b1374ee2e756ae28aadfab5b162b65ea8da22974e5f8c1d",
+  [
+   "iTrust ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "9qS5OT/rkZzagnNnLjdawEe0ixdyP+C+JYxsk23BGI0=",
+  "f6a4b9393feb919cda8273672e375ac047b48b17723fe0be258c6c936dc1188d",
+  [
+   "TrustAsia ECC EV TLS CA G2"
+  ],
+  true
+ ],
+ [
+  "9txvjDowBhhCEiGfjgacY+LBti+YanbxSA5WDXmiCBk=",
+  "f6dc6f8c3a3006184212219f8e069c63e2c1b62f986a76f1480e560d79a20819",
+  [
+   "JoySSL ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "9vCfWQvK73Fpm+vFHRSFb1GMEe+jrHgkRGYDgnPa5M0=",
+  "f6f09f590bcaef71699bebc51d14856f518c11efa3ac78244466038273dae4cd",
+  [
+   "CERTDATA SSL EV ECC CA  [Run by the Issuer]"
+  ],
+  true
+ ],
+ [
+  "A6+FpiB7B1pUGaZoBcMZ4MnWCATp6BdcEm2cNMOWm3M=",
+  "03af85a6207b075a5419a66805c319e0c9d60804e9e8175c126d9c34c3969b73",
+  [
+   "iTrust ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "ABohyUv2yKwrj07ViEB9SgfSMpe6+G4RvaB7869gYaQ=",
+  "001a21c94bf6c8ac2b8f4ed588407d4a07d23297baf86e11bda07bf3af6061a4",
+  [
+   "DigiCert Secure Site Pro EV ECC CN CA G3"
+  ],
+  true
+ ],
+ [
+  "AL/7FpWAouK0/07PMAyzjk9aKTezKRO9/ksLpB7QgpA=",
+  "00bffb169580a2e2b4ff4ecf300cb38e4f5a2937b32913bdfe4b0ba41ed08290",
+  [
+   "cnTrus EV SSL - ECC"
+  ],
+  true
+ ],
+ [
+  "AW191Or9/rr7bm1xPdsvaWeUUt+lfxY77hstOrTylbc=",
+  "016d7dd4eafdfebafb6e6d713ddb2f69679452dfa57f163bee1b2d3ab4f295b7",
+  [
+   "Apple Public Server ECC CA 11 - G1"
+  ],
+  true
+ ],
+ [
+  "AdP/iRzhlqZTNB5kWPVQycXqelrhzOIKeur3cseH+6k=",
+  "01d3ff891ce196a653341e6458f550c9c5ea7a5ae1cce20a7aeaf772c787fba9",
+  [
+   "DigiCert Secure Site Korea EV ECC CA"
+  ],
+  true
+ ],
+ [
+  "Ae4QyOdC+Z62ZGDa5hi17FulLQzcDztDMvPwyoKsXhE=",
+  "01ee10c8e742f99eb66460dae618b5ec5ba52d0cdc0f3b4332f3f0ca82ac5e11",
+  [
+   "NtangledState ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "B+H6vt9fAvwpDNQGSPuXSCGgCdNJVY7TrhPsTI9kkjk=",
+  "07e1fabedf5f02fc290cd40648fb974821a009d349558ed3ae13ec4c8f649239",
+  [
+   "BJCA EV SSL CA2 G3"
+  ],
+  false
+ ],
+ [
+  "B+e4p+Pg/8LH8Y/hd7OVQzRyWCNjW67kuw45RxS2H/o=",
+  "07e7b8a7e3e0ffc2c7f18fe177b3954334725823635baee4bb0e394714b61ffa",
+  [
+   "TrustSign ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "B3SYowuqr6O2cz9jLEn6/2MBbD9I9YZYmd58lDVi+K0=",
+  "077498a30baaafa3b6733f632c49faff63016c3f48f5865899de7c943562f8ad",
+  [
+   "CERTDATA SMIME OV ECC CA  [Run by the Issuer]"
+  ],
+  true
+ ],
+ [
+  "B6ndYwXFNRsPz+FmIUAAWAxXb1X0co2J0LSpo9CSrwU=",
+  "07a9dd6305c5351b0fcfe166214000580c576f55f4728d89d0b4a9a3d092af05",
+  [
+   "Certera DV SSL CA - ECC"
+  ],
+  true
+ ],
+ [
+  "BN549JsuFrMxQBMTu0Rmb75e2HM0fxAipHgnBimbxHM=",
+  "04de78f49b2e16b331401313bb44666fbe5ed873347f1022a4782706299bc473",
+  [
+   "XinChaCha Trust ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "BrDTQv+ioWNZeYFnvfqDY6CWpQ7tPtfBtFCPsRg8oYY=",
+  "06b0d342ffa2a16359798167bdfa8363a096a50eed3ed7c1b4508fb1183ca186",
+  [
+   "e-Szigno Qualified TLS CA 2026"
+  ],
+  true
+ ],
+ [
+  "BrilTykgcj+LFEJJkszef+dbFdlz0cJlB+DZUvymwlU=",
+  "06b8a54f2920723f8b14424992ccde7fe75b15d973d1c26507e0d952fca6c255",
+  [
+   "RZTrust ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "C0ruG6pqJqe+UDfJO02OWmh2qaGi8SKyJkfeZdqg0Nc=",
+  "0b4aee1baa6a26a7be5037c93b4d8e5a6876a9a1a2f122b22647de65daa0d0d7",
+  [
+   "Sectigo Public Server Authentication CA OV E36"
+  ],
+  true
+ ],
+ [
+  "CBpKKUYnWuYNjyn6A4C6+fbIOhB5kbX1rkHpBJ+7g0Y=",
+  "081a4a2946275ae60d8f29fa0380baf9f6c83a107991b5f5ae41e9049fbb8346",
+  [
+   "e-Szigno OV TLS CA 2023"
+  ],
+  true
+ ],
+ [
+  "CLOmM1/OXvSPjw5UOYbAf9GKOxImEp9hhku9W90fHMk=",
+  "08b3a6335fce5ef48f8f0e543986c07fd18a3b1226129f61864bbd5bdd1f1cc9",
+  [
+   "GlobalSign"
+  ],
+  true
+ ],
+ [
+  "CtBkdSMYFcbDm93WqDl2w4aG4lRl0t4pSXZrBwxP4NQ=",
+  "0ad06475231815c6c39bddd6a83976c38686e25465d2de2949766b070c4fe0d4",
+  [
+   "ISSAuth ECC EV CA"
+  ],
+  true
+ ],
+ [
+  "D50wiWF2vz5GUxozRCECcWfaf2QSpMpht0dD/iVCDDI=",
+  "0f9d30896176bf3e46531a334421027167da7f6412a4ca61b74743fe25420c32",
+  [
+   "Verokey ECC Organization Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "D9cufgL1WPvVfln+nAZCjnwBzvm0PkPT02NbL/keD3w=",
+  "0fd72e7e02f558fbd57e59fe9c06428e7c01cef9b43e43d3d3635b2ff91e0f7c",
+  [
+   "sslTrus (ECC) EV CA"
+  ],
+  true
+ ],
+ [
+  "DY8JJQwZ6uXj315rBoC1aXXql5WkpvH6uiBPe+3wBv4=",
+  "0d8f09250c19eae5e3df5e6b0680b56975ea9795a4a6f1faba204f7bedf006fe",
+  [
+   "XServer ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "DqywqWwTJGFOkcrnV9IPNGtEO/GJMB1Y28mAQyChmRY=",
+  "0eacb0a96c1324614e91cae757d20f346b443bf189301d58dbc9804320a19916",
+  [
+   "DigiCert Secure Site Korea ECC CA"
+  ],
+  true
+ ],
+ [
+  "DuV9kinKceC5mT+5PkiRrL4kz/gqWVCOloO5GTLSA8I=",
+  "0ee57d9229ca71e0b9993fb93e4891acbe24cff82a59508e9683b91932d203c2",
+  [
+   "TrustSign ECC DV CA"
+  ],
+  true
+ ],
+ [
+  "E7KBGe5PvuRcg4hyZXb7k2MMDyymhBAYfQXlw7k4cAY=",
+  "13b28119ee4fbee45c8388726576fb93630c0f2ca68410187d05e5c3b9387006",
+  [
+   "ZDNS ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "EBjFan9QHb3dlwy+//7dCdhA4Vur/QsIf+0ayjdJM9I=",
+  "1018c56a7f501dbddd970cbefffedd09d840e15babfd0b087fed1aca374933d2",
+  [
+   "Valid Certificadora ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "EHXD4myN+2MrM+IynQeU7/1jgYeeymnT6kYKTvpkbpU=",
+  "1075c3e26c8dfb632b33e2329d0794effd6381879eca69d3ea460a4efa646e95",
+  [
+   "Sectigo CN Public Server Authentication CA OV E31"
+  ],
+  true
+ ],
+ [
+  "EeanMg3Yqy6aN2LhC28wADhHDB/czZ9k4RcepvoGwRg=",
+  "11e6a7320dd8ab2e9a3762e10b6f300038470c1fdccd9f64e1171ea6fa06c118",
+  [
+   "Amazon ECDSA 256 M03"
+  ],
+  true
+ ],
+ [
+  "EohwrK1N7rr3bRQphPj4j2cel+B2d0NNbM9PWHNDXpM=",
+  "128870acad4deebaf76d142984f8f88f671e97e07677434d6ccf4f5873435e93",
+  [
+   "COMODO ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "EpDVaQpHC6R7MqAtWJLlnNkm9EoXtdEDpjHqH3EXOGs=",
+  "1290d5690a470ba47b32a02d5892e59cd926f44a17b5d103a631ea1f7117386b",
+  [
+   "Certera ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "EsnMoa0cXNU/mGcJC4X0U1b5d9MvFZMsA+8fhW69lUA=",
+  "12c9cca1ad1c5cd53f9867090b85f45356f977d32f15932c03ef1f856ebd9540",
+  [
+   "iTrust ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "F+rAPxJ5zYSeCxmizFQbBCcUq1VVDTL2JzWYdqRY+a4=",
+  "17eac03f1279cd849e0b19a2cc541b042714ab55550d32f627359876a458f9ae",
+  [
+   "GeoSSL ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "F0jeu1ooaExK80ncqyacDPz1VBwmJ/q46tOMOiz4C1A=",
+  "1748debb5a28684c4af349dcab269c0cfcf5541c2627fab8ead38c3a2cf80b50",
+  [
+   "Valid Certificadora ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "FFXxLheN9s893pVXnMlRnGpl8sSJRMnaghLMByYYI1Y=",
+  "1455f12e178df6cf3dde95579cc9519c6a65f2c48944c9da8212cc0726182356",
+  [
+   "GEANT EV ECC CA 4"
+  ],
+  true
+ ],
+ [
+  "FVfl1r7A/nbUaPI8gp/6mC1lvxpub3NNCfyJOg0q9oA=",
+  "1557e5d6bec0fe76d468f23c829ffa982d65bf1a6e6f734d09fc893a0d2af680",
+  [
+   "GeoSSL ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "FfstIBJRQL/OSddFhkXVXxYXvlwpeV4N5QyzQSOMer4=",
+  "15fb2d20125140bfce49d7458645d55f1617be5c29795e0de50cb341238c7abe",
+  [
+   "e-Szigno Qualified TLS CA 2023"
+  ],
+  true
+ ],
+ [
+  "FsrEuAHrRYcVDNc+sPm5kgJtIGBqsCysK+zI2a+ox7c=",
+  "16cac4b801eb4587150cd73eb0f9b992026d20606ab02cac2becc8d9afa8c7b7",
+  [
+   "Alpiro ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "FzrwxlMZfpxag6z6wBUHrhwtuLStoGOfPjc9CnTrM6M=",
+  "173af0c653197e9c5a83acfac01507ae1c2db8b4ada0639f3e373d0a74eb33a3",
+  [
+   "Amazon SFG2 N2 ECDSA 256 Root M1"
+  ],
+  true
+ ],
+ [
+  "G/JwHP/ydSe7pufWcUyNckBrxBbnQ6Kmqw/OFPPiQI0=",
+  "1bf2701cfff27527bba6e7d6714c8d72406bc416e743a2a6ab0fce14f3e2408d",
+  [
+   "e-Szigno Online SSL CA 2017"
+  ],
+  true
+ ],
+ [
+  "G8Vosi4orjbR2HvKm26KQP2M6OYZ164PCBbdCBekXCQ=",
+  "1bc568b22e28ae36d1d87bca9b6e8a40fd8ce8e619d7ae0f0816dd0817a45c24",
+  [
+   "Site Blindado ECC Organization Validation Secure Server CA 3"
+  ],
+  true
+ ],
+ [
+  "GE+HA2pOP4xPkalzLKDvBn9+H2GvpzI92tTTxyspNKk=",
+  "184f87036a4e3f8c4f91a9732ca0ef067f7e1f61afa7323ddad4d3c72b2934a9",
+  [
+   "ISSAuth ECC OV CA"
+  ],
+  true
+ ],
+ [
+  "GTwj8KgvAk3fMOhcOXZxLN2AONP4zFu12bxmC/02CNI=",
+  "193c23f0a82f024ddf30e85c3976712cdd8038d3f8cc5bb5d9bc660bfd3608d2",
+  [
+   "E-SAFER CYBERSECURITY ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "GVnjj7fT/Ba+5eIOg04sZme/Dp5rmAa4a9QKbWbHFtA=",
+  "1959e38fb7d3fc16bee5e20e834e2c6667bf0e9e6b9806b86bd40a6d66c716d0",
+  [
+   "Cloudflare TLS Issuing ECC CA 4"
+  ],
+  true
+ ],
+ [
+  "GmEhg01UBQFf09iglKKYe5Sr8sr1NtN64UTtaXnDjrk=",
+  "1a6121834d5405015fd3d8a094a2987b94abf2caf536d37ae144ed6979c38eb9",
+  [
+   "CATrust ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "Gq9gYGS4KBCAsnDX8iXrh8ov76DsxB6UoNVgZ6q6XoY=",
+  "1aaf606064b8281080b270d7f225eb87ca2fefa0ecc41e94a0d56067aaba5e86",
+  [
+   "DigiCert QV G3 Qualified BE itsme ECC P256 SHA256 2025 CA1"
+  ],
+  true
+ ],
+ [
+  "H+5ErRMlCt+Y6SWx+LsLzsfdqO6rR8VCeSlgzeC0WN4=",
+  "1fee44ad13250adf98e925b1f8bb0bcec7dda8eeab47c542792960cde0b458de",
+  [
+   "USERTrust ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "H/JDK4RCn1ON5+JhG84Im0ifJEdnYu6gV6VM2gFIkQM=",
+  "1ff2432b84429f538de7e2611bce089b489f24476762eea057a54cda01489103",
+  [
+   "Alpiro ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "HGXB7TIfcoLqLINF3LJD2A9t3V4VdHjcBv6LboViQMo=",
+  "1c65c1ed321f7282ea2c8345dcb243d80f6ddd5e157478dc06fe8b6e856240ca",
+  [
+   "e-Szigno Class2 SSL CA 2017"
+  ],
+  true
+ ],
+ [
+  "Hru600OMNsR6cq9dg1QiVywj4GoRXDlpcyY8kmoxUy4=",
+  "1ebbbad3438c36c47a72af5d835422572c23e06a115c396973263c926a31532e",
+  [
+   "Certera ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "IGMCGZ2d9Wh2CBWmIC0OOwUmTfEvJBtQAAkoLvXUR9w=",
+  "206302199d9df568760815a6202d0e3b05264df12f241b500009282ef5d447dc",
+  [
+   "InCommon ECC Secure Email CA 3"
+  ],
+  true
+ ],
+ [
+  "IGnQeIPjbxiR+JteR7AkUXl7pV+19BT4x3o15saZBNE=",
+  "2069d07883e36f1891f89b5e47b02451797ba55fb5f414f8c77a35e6c69904d1",
+  [
+   "AE1"
+  ],
+  true
+ ],
+ [
+  "ISjgQ43a/L5vPV4rkHxxOWQlbyLFGRq1sVk7ay9D3W4=",
+  "2128e0438ddafcbe6f3d5e2b907c713964256f22c5191ab5b1593b6b2f43dd6e",
+  [
+   "cPanel ECC Extended Validation Secure Server CA 3"
+  ],
+  true
+ ],
+ [
+  "IUntA2TGvGsJRd1XrGg2Y7dxJ73p4cADKYPamKiIAPs=",
+  "2149ed0364c6bc6b0945dd57ac683663b77127bde9e1c0032983da98a88800fb",
+  [
+   "WISeKey CertifyID SSL GC CA 1"
+  ],
+  true
+ ],
+ [
+  "Ig6iPIN1s4aj5kg08ytY8Mtu+5VMfrqRVD2E0GaTqqw=",
+  "220ea23c8375b386a3e64834f32b58f0cb6efb954c7eba91543d84d06693aaac",
+  [
+   "CTI ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "IxljKvMO0/JVfu5YUb3d4Gtvua9MNxJCqPXsU6nr4hg=",
+  "2319632af30ed3f2557eee5851bddde06b6fb9af4c371242a8f5ec53a9ebe218",
+  [
+   "InCommon ECC OV SSL CA 3"
+  ],
+  true
+ ],
+ [
+  "JEa9bLzQ1IZeG2imjTLMA+kakRvgwcIMaaeKq70eCDU=",
+  "2446bd6cbcd0d4865e1b68a68d32cc03e91a911be0c1c20c69a78aabbd1e0835",
+  [
+   "Omit Security ECC Extended Validation CA"
+  ],
+  true
+ ],
+ [
+  "Js263FpzCgFxGxbtSYGcowFcKG4SjKAkg5R8oucb6bk=",
+  "26cdbadc5a730a01711b16ed49819ca3015c286e128ca02483947ca2e71be9b9",
+  [
+   "Sectigo ECC Domain Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "JtXGnD/eYf2MNlncNj/WbCi9uD6VYCdIXyT735ieGbg=",
+  "26d5c69c3fde61fd8c3659dc363fd66c28bdb83e956027485f24fbdf989e19b8",
+  [
+   "TrustSign ECC EV CA"
+  ],
+  true
+ ],
+ [
+  "JtxKiGDK4O19TXPDK22DSsOnSpwT+7v8tpDrWRaLlCk=",
+  "26dc4a8860cae0ed7d4d73c32b6d834ac3a74a9c13fbbbfcb690eb59168b9429",
+  [
+   "Amazon ECDSA 256 M06"
+  ],
+  true
+ ],
+ [
+  "KCVGX9PZojp3nb42QFg8CInxwnSWCYZ4kG3HC87bf4o=",
+  "2825465fd3d9a23a779dbe3640583c0889f1c27496098678906dc70bcedb7f8a",
+  [
+   "CERTDATA SSL DV ECC CA  [Run by the Issuer]"
+  ],
+  true
+ ],
+ [
+  "KEfbOZyGCFUBzJZiZQbU/I60GckBWF8w10VqJoSlCiM=",
+  "2847db399c86085501cc96626506d4fc8eb419c901585f30d7456a2684a50a23",
+  [
+   "Verokey Secure Site (ECC)"
+  ],
+  true
+ ],
+ [
+  "KO2Ubpl5a/y6apl2WcrkQpOpGCrMsG7QHTAnvVLrP3w=",
+  "28ed946e99796bfcba6a997659cae44293a9182accb06ed01d3027bd52eb3f7c",
+  [
+   "GoGetSSL ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "KZiLkK8HMbpxJlPzQa3CEz5YMCWvdd0o1cov4/NrxCA=",
+  "29988b90af0731ba712653f341adc2133e583025af75dd28d5ca2fe3f36bc420",
+  [
+   "GeoTrust EV ECC CA 2018"
+  ],
+  true
+ ],
+ [
+  "KeMXA7j8UDafIgEB0Amf1QjCa24Tn+v3q9z6E3lRPgA=",
+  "29e31703b8fc50369f220101d0099fd508c26b6e139febf7abdcfa1379513e00",
+  [
+   "Izenpe ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "KosNJKjJzePDrgj1l03JsyOsSgQ99jT6n65eeJHESEk=",
+  "2a8b0d24a8c9cde3c3ae08f5974dc9b323ac4a043df634fa9fae5e7891c44849",
+  [
+   "cnWebTrust Client - ECC"
+  ],
+  true
+ ],
+ [
+  "Kt2bkYM55rPaGBFYxTLlq8AIJqapRcc1eKjai8GUPO0=",
+  "2add9b918339e6b3da181158c532e5abc00826a6a945c73578a8da8bc1943ced",
+  [
+   "Cloudflare TLS Issuing ECC CA 1"
+  ],
+  true
+ ],
+ [
+  "KwGeOXSHXIjrtIoo644ROMza/7mmQURrMEoYJqrmp2E=",
+  "2b019e3974875c88ebb48a28eb8e1138ccdaffb9a641446b304a1826aae6a761",
+  [
+   "Amazon ECDSA 256 S18"
+  ],
+  true
+ ],
+ [
+  "KyduTQTv/KFE0wV6Kbd8bLw4hnvBI5vEpdssKDDSUb4=",
+  "2b276e4d04effca144d3057a29b77c6cbc38867bc1239bc4a5db2c2830d251be",
+  [
+   "One Sign ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "L3rBRSWPTFgCBO4GFI8sw3YeGUAcaIiu1ca/9m0s7DM=",
+  "2f7ac145258f4c580204ee06148f2cc3761e19401c6888aed5c6bff66d2cec33",
+  [
+   "Amazon ECDSA 256 S06"
+  ],
+  true
+ ],
+ [
+  "L4q9ILB+EyvjFKWbhrCSV/fq9CRcnS/EmX6BUSqw8Zo=",
+  "2f8abd20b07e132be314a59b86b09257f7eaf4245c9d2fc4997e81512ab0f19a",
+  [
+   "cPanel High Assurance ECC Certification Authority"
+  ],
+  true
+ ],
+ [
+  "LPMwfvM0CyZ5pld9QzBwmLEh+sdmm4lJ5sXcUnIgxB8=",
+  "2cf3307ef3340b2679a6577d43307098b121fac7669b8949e6c5dc527220c41f",
+  [
+   "Sectigo Public Server Authentication CA DV E40"
+  ],
+  true
+ ],
+ [
+  "LRcBzBAV4sWDEQX1oGw//Pp/8lNcjtvAjqFKhdZJSgQ=",
+  "2d1701cc1015e2c5831105f5a06c3ffcfa7ff2535c8edbc08ea14a85d6494a04",
+  [
+   "BJCA IV SSL CA2 G3"
+  ],
+  false
+ ],
+ [
+  "LTu6tENFs1xZQP1NiYhwg6AMeqalq2jUuwpowf0rQuY=",
+  "2d3bbab44345b35c5940fd4d89887083a00c7aa6a5ab68d4bb0a68c1fd2b42e6",
+  [
+   "Sectigo Qualified Website Authentication CA E35"
+  ],
+  true
+ ],
+ [
+  "LUbiRYLu1pSHTj3Z+ypCjtIr7U83tgAbsXPL2H+meVE=",
+  "2d46e24582eed694874e3dd9fb2a428ed22bed4f37b6001bb173cbd87fa67951",
+  [
+   "Global Trust CA - DV (ECC)"
+  ],
+  true
+ ],
+ [
+  "Lr2fY89asbE9ohd7WW8tLI0pvoPLX+Wt/N7mP+ri3c0=",
+  "2ebd9f63cf5ab1b13da2177b596f2d2c8d29be83cb5fe5adfcdee63feae2ddcd",
+  [
+   "Apple Public EV Server ECC CA 1 - G1"
+  ],
+  true
+ ],
+ [
+  "LwihKDIA6ni08ZkIsgDOSyt5oj7u8VjDOl6ycURC1Ck=",
+  "2f08a1283200ea78b4f19908b200ce4b2b79a23eeef158c33a5eb2714442d429",
+  [
+   "TrustSign ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "M0KI4Ko0g5TclE/ltD5sgAvt8tWcj6K5Je7fmwLXcmg=",
+  "334288e0aa348394dc944fe5b43e6c800bedf2d59c8fa2b925eedf9b02d77268",
+  [
+   "cPanel Extended Validation ECC Certification Authority"
+  ],
+  true
+ ],
+ [
+  "MJgbog9sebnSl6VQp0vcjzP+YFrOUNbLHoygKMVdrVc=",
+  "30981ba20f6c79b9d297a550a74bdc8f33fe605ace50d6cb1e8ca028c55dad57",
+  [
+   "XinChaCha Trust ECC Secure Email CA 2"
+  ],
+  true
+ ],
+ [
+  "MMkARzLCDka9T1FV6sAvs+cZUAaL2QbYfVCCeg3D0W8=",
+  "30c9004732c20e46bd4f5155eac02fb3e71950068bd906d87d50827a0dc3d16f",
+  [
+   "DigiCert High Assurance Trust Service ECC EV CA"
+  ],
+  true
+ ],
+ [
+  "Mg4fdox/AdxNXF8FVxl956AK4z/M3V3fNH5JYxAVfu4=",
+  "320e1f768c7f01dc4d5c5f0557197de7a00ae33fccdd5ddf347e496310157eee",
+  [
+   "DigiCert Basic ECC CN CA G2"
+  ],
+  true
+ ],
+ [
+  "MxdHGRZ7LjsiyER0ypQ2XivrmpBgAU9/a6gf1ko2sQk=",
+  "33174719167b2e3b22c84474ca94365e2beb9a9060014f7f6ba81fd64a36b109",
+  [
+   "Apple Public Server ECC CA 12 - G1"
+  ],
+  true
+ ],
+ [
+  "N0HJoAyL4tcbcLYoAZN6JnN7YPYWA2R660IqdcaR2Xc=",
+  "3741c9a00c8be2d71b70b62801937a26737b60f61603647aeb422a75c691d977",
+  [
+   "sslTrus ECC Secure Email CA 2"
+  ],
+  true
+ ],
+ [
+  "NYhfMHoE9+N6JojtfJWg9Dt5qceArZ6tLGOEYq7WmOM=",
+  "35885f307a04f7e37a2688ed7c95a0f43b79a9c780ad9ead2c638462aed698e3",
+  [
+   "Genious Communications ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "NodEgLRdUtj/Cm5LdQFzr6BIONhbXlzcV7NAqMo879U=",
+  "36874480b45d52d8ff0a6e4b750173afa04838d85b5e5cdc57b340a8ca3cefd5",
+  [
+   "Sectigo ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "NpARUc4wu58rHlvrDL+uMhihLEj4VjsGmuwQOFdcCoU=",
+  "36901151ce30bb9f2b1e5beb0cbfae3218a12c48f8563b069aec1038575c0a85",
+  [
+   "\u5b9d\u5854 ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "Npod1XsOwiAqsSReK1vco3WHhvi/2dcU/nupbYHmSmo=",
+  "369a1dd57b0ec2202ab1245e2b5bdca3758786f8bfd9d714fe7ba96d81e64a6a",
+  [
+   "E-SAFER ORGANIZATION SSL ECC CA  [Run by the Issuer]"
+  ],
+  true
+ ],
+ [
+  "NqvDJlas/GRcYbcWE8S/IceH9cq77kg0jVhZeAPXq8k=",
+  "36abc32656acfc645c61b71613c4bf21c787f5cabbee48348d58597803d7abc9",
+  [
+   "Amazon Root CA 3"
+  ],
+  true
+ ],
+ [
+  "O0m5yObV4fYLRVw9HYDQAt0LFs94XlBp0zKzD8rjXHQ=",
+  "3b49b9c8e6d5e1f60b455c3d1d80d002dd0b16cf785e5069d332b30fcae35c74",
+  [
+   "DNSPod ECC EV"
+  ],
+  true
+ ],
+ [
+  "O2mnRlU/q0zBEliHGyx4erLTBw5mfoMDZv8VW4itE4U=",
+  "3b69a746553fab4cc11258871b2c787ab2d3070e667e830366ff155b88ad1385",
+  [
+   "\u7eb3\u7f51 ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "O5KO2F4RfeHFC5s/UN6VSnL6XrTyxMvHwU0BJ67S3pE=",
+  "3b928ed85e117de1c50b9b3f50de954a72fa5eb4f2c4cbc7c14d0127aed2de91",
+  [
+   "Amazon ECDSA 256 S21"
+  ],
+  true
+ ],
+ [
+  "O5TQDB/wa4SkRjBrQL2Aq9CG317H9MDDgpTVcrpJDa4=",
+  "3b94d00c1ff06b84a446306b40bd80abd086df5ec7f4c0c38294d572ba490dae",
+  [
+   "WE4"
+  ],
+  true
+ ],
+ [
+  "O6ivy7s2U9ZWSHTNRccZ3TMK7DqDfkguqhJ9PdV8ZtE=",
+  "3ba8afcbbb3653d6564874cd45c719dd330aec3a837e482eaa127d3dd57c66d1",
+  [
+   "ZwTrus ECC Client CA"
+  ],
+  true
+ ],
+ [
+  "OIPaHQX/1ijRXDAogCIp0fJvOFmAwNZfokh0jDupQ/s=",
+  "3883da1d05ffd628d15c3028802229d1f26f385980c0d65fa248748c3ba943fb",
+  [
+   "Verokey Verified Business ECC"
+  ],
+  true
+ ],
+ [
+  "OL0bKOdUSLHUHrFUERbz016kPXNkYaN0TJUKfwHea20=",
+  "38bd1b28e75448b1d41eb1541116f3d35ea43d736461a3744c950a7f01de6b6d",
+  [
+   "cnTrus OV SSL - ECC"
+  ],
+  true
+ ],
+ [
+  "ORuXcQB//xhdb52by/Vmo/qhrTuazztSjlMMhaafJZ0=",
+  "391b9771007fff185d6f9d9bcbf566a3faa1ad3b9acf3b528e530c85a69f259d",
+  [
+   "COMODO ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "OfJVHRuRs5IDH+t4IulYcJPnZkC0bPLMVG6KzJbWLLo=",
+  "39f2551d1b91b392031feb7822e9587093e76640b46cf2cc546e8acc96d62cba",
+  [
+   "Amazon ECDSA 256 M05"
+  ],
+  true
+ ],
+ [
+  "P2AJPMcGniek/pkSsIr3kDN6gzhZEa0lrQx2GHHln0E=",
+  "3f60093cc7069e27a4fe9912b08af790337a83385911ad25ad0c761871e59f41",
+  [
+   "Sectigo Qualified Website Authentication CA E39"
+  ],
+  true
+ ],
+ [
+  "PCnX/sRleYJP1z0cO3yKQbR6+NN9ywVZIPJzzytrEH8=",
+  "3c29d7fec46579824fd73d1c3b7c8a41b47af8d37dcb055920f273cf2b6b107f",
+  [
+   "UbiquiTLS\u2122 DV ECC Server CA"
+  ],
+  true
+ ],
+ [
+  "PRcljLZm+PUuo/QCHUFdjCyCwTjglb9Jg7caPjv8bI0=",
+  "3d17258cb666f8f52ea3f4021d415d8c2c82c138e095bf4983b71a3e3bfc6c8d",
+  [
+   "Global Trust CA - EV (ECC)"
+  ],
+  true
+ ],
+ [
+  "PhnO0Zbg/VdTOBKe2C8933kqsuYzsgCxrhaMawgi6Js=",
+  "3e19ced196e0fd575338129ed82f3ddf792ab2e633b200b1ae168c6b0822e89b",
+  [
+   "BJCA DV SSL CA2 G3"
+  ],
+  false
+ ],
+ [
+  "PmqkRAF1ZpNBGgE1fKwSFH2jXK5foG8fHryhWbon5ec=",
+  "3e6aa44401756693411a01357cac12147da35cae5fa06f1f1ebca159ba27e5e7",
+  [
+   "PSW GROUP (ECC) DV CA"
+  ],
+  true
+ ],
+ [
+  "PrR6EH8Bm2wimAptoITpdhgeQfnUp4ASjI8FRS+Bq7E=",
+  "3eb47a107f019b6c22980a6da084e976181e41f9d4a780128c8f05452f81abb1",
+  [
+   "GoGetSSL ECC OV CA"
+  ],
+  true
+ ],
+ [
+  "QkMWJ+p2zHhpf5FeNFWxsuyC/y9jgO5kI+88CEC35jE=",
+  "42431627ea76cc78697f915e3455b1b2ec82ff2f6380ee6423ef3c0840b7e631",
+  [
+   "e-Szigno Root CA 2017"
+  ],
+  true
+ ],
+ [
+  "QmfmEZOKMCSNCo76MUoMqXBJELPzPieICN7H7Rt9/bY=",
+  "4267e611938a30248d0a8efa314a0ca9704910b3f33e278808dec7ed1b7dfdb6",
+  [
+   "CATrust ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "Qn2rVbyC3wQTe4rKJB9XU1WaCtwtBNpusM7f5eHjj9M=",
+  "427dab55bc82df04137b8aca241f5753559a0adc2d04da6eb0cedfe5e1e38fd3",
+  [
+   "Amazon ECDSA 256 M01"
+  ],
+  true
+ ],
+ [
+  "Qqq7/u/cV5BMNMDveXsUgF1PfU8+KpkMKDnf5E77xcU=",
+  "42aabbfeefdc57904c34c0ef797b14805d4f7d4f3e2a990c2839dfe44efbc5c5",
+  [
+   "CTI ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "RIm3sUp38QcMpkuc0BxL/ND6ICnaLhVQt8Ss75Q8Stc=",
+  "4489b7b14a77f1070ca64b9cd01c4bfcd0fa2029da2e1550b7c4acef943c4ad7",
+  [
+   "TBS ECC Organization Validation Secure Server CA 3"
+  ],
+  true
+ ],
+ [
+  "Req3epNPjKJ+Rs6KENthIqbXt0QUQNEqKEs3d3aoHyk=",
+  "45eab77a934f8ca27e46ce8a10db6122a6d7b7441440d12a284b377776a81f29",
+  [
+   "ZwTrus ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "S3q9Rterro1Xg3DAezkzEPMCdEp1MvG6n+mSxrdMylY=",
+  "4b7abd46d7abae8d578370c07b393310f302744a7532f1ba9fe992c6b74cca56",
+  [
+   "e-Szigno Qualified CA 2017"
+  ],
+  true
+ ],
+ [
+  "S8ONpv/YMOiS0tEEAZhmxhwLffKi9mCvgovq5sGZHZ0=",
+  "4bc38da6ffd830e892d2d104019866c61c0b7df2a2f660af828beae6c1991d9d",
+  [
+   "e-Szigno DV TLS CA 2025"
+  ],
+  true
+ ],
+ [
+  "S9iaDtfedpswiFg99kL/1fGIcuuU0gvf0uBHeNGHlmw=",
+  "4bd89a0ed7de769b3088583df642ffd5f18872eb94d20bdfd2e04778d187966c",
+  [
+   "CertCloud ECC EV TLS CA"
+  ],
+  true
+ ],
+ [
+  "SM9Xyw9hNxw5i17xxTmtGrBPfKQFpQaYXQuRAEx9ygs=",
+  "48cf57cb0f61371c398b5ef1c539ad1ab04f7ca405a506985d0b91004c7dca0b",
+  [
+   "Secure Site Pro ECC CA G2"
+  ],
+  true
+ ],
+ [
+  "SdjO4N4eXU5cCIXKkwtj+vbankOJvYFdIx6YtgnQs0Q=",
+  "49d8cee0de1e5d4e5c0885ca930b63faf6da9e4389bd815d231e98b609d0b344",
+  [
+   "TRUSTCERT TECNOLOGIA E SERVICOS EM CERTIFICACAO ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "SslXDaAyof4AV3olgw3p81pWD2rpJ9cFZhucqZZTT5k=",
+  "4ac9570da032a1fe00577a25830de9f35a560f6ae927d705661b9ca996534f99",
+  [
+   "Sectigo Qualified Website Authentication CA Natural E39"
+  ],
+  true
+ ],
+ [
+  "St9JmABfeb8GNX1ubd+P6jSy5+MjygSinCt8QDXYLn4=",
+  "4adf4998005f79bf06357d6e6ddf8fea34b2e7e323ca04a29c2b7c4035d82e7e",
+  [
+   "FujiSSL ECC Extended Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "T0oCV280crU8YKWrMFgkTh/VU7kh+s+0bkJTqSywWSM=",
+  "4f4a02576f3472b53c60a5ab3058244e1fd553b921facfb46e4253a92cb05923",
+  [
+   "RZTrust ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "TF2ppE9jKLrVQ15YMiMOCrWMC/RJo9NwPrd6tYz2cK4=",
+  "4c5da9a44f6328bad5435e5832230e0ab58c0bf449a3d3703eb77ab58cf670ae",
+  [
+   "cnWebTrust ECC Secure Email CA 2"
+  ],
+  true
+ ],
+ [
+  "UJd7EKNaKP0I5AOmPVjTsmFeym78buyJ/UWoURYuvQA=",
+  "50977b10a35a28fd08e403a63d58d3b2615eca6efc6eec89fd45a851162ebd00",
+  [
+   "InCommon ECC Server CA 2"
+  ],
+  true
+ ],
+ [
+  "UMr9k5clLq6HrdNc5SEiok4r2rONjYgWHW/eisDP7Gg=",
+  "50cafd9397252eae87add35ce52122a24e2bdab38d8d88161d6fde8ac0cfec68",
+  [
+   "sslTrus (ECC) DV CA"
+  ],
+  true
+ ],
+ [
+  "UmbWx5Q+xQ+XNQmthXd2WrdYe90ISOCFt1UVQHdQJc4=",
+  "5266d6c7943ec50f973509ad8577765ab7587bdd0848e085b7551540775025ce",
+  [
+   "Sectigo CN Public Server Authentication CA DV E31"
+  ],
+  true
+ ],
+ [
+  "Upu5z3sWBIT8QXlUVp5FSC+Sg4CMxi8fypXVuzxCnOc=",
+  "529bb9cf7b160484fc417954569e45482f9283808cc62f1fca95d5bb3c429ce7",
+  [
+   "GoGetSSL ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "UqX0nbABVp5VC7JTjlMCX5lb7bevqfQbLXs2Gr7HcZ0=",
+  "52a5f49db001569e550bb2538e53025f995bedb7afa9f41b2d7b361abec7719d",
+  [
+   "TLC ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "UuJ7x0H9o0IbUNyQhV4BmU2NiTOB3fZQPR4wMxV8VKo=",
+  "52e27bc741fda3421b50dc90855e01994d8d893381ddf6503d1e3033157c54aa",
+  [
+   "Amazon ECDSA 256 S08"
+  ],
+  true
+ ],
+ [
+  "V/4C4+tqlkUohkfNixHEq6crrJBV+MASMk84K+xUpCY=",
+  "57fe02e3eb6a9645288647cd8b11c4aba72bac9055f8c012324f382bec54a426",
+  [
+   "\u65f6\u4ee3\u4e92\u8054 ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "V7DzJVEWJt7GHCle7kd8U7LwXKBco+1uNjtC33r3Zgk=",
+  "57b0f325511626dec61c295eee477c53b2f05ca05ca3ed6e363b42df7af76609",
+  [
+   "sslTrus ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "VABp5bVLFwCR9KoZSjjgGwcBPkUukdfrh7yp69xiNDU=",
+  "540069e5b54b170091f4aa194a38e01b07013e452e91d7eb87bca9ebdc623435",
+  [
+   "Trustico ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "VOrToxyVTrm1aNJYh+TSfDnenX1WA6/9M1T6hXzaU3s=",
+  "54ead3a31c954eb9b568d25887e4d27c39de9d7d5603affd3354fa857cda537b",
+  [
+   "cnTrus ECC Secure Email CA 2"
+  ],
+  true
+ ],
+ [
+  "VSIhlyLVTq0piI3j7ajNA5ZmdmgumlgTW+MV/okesCc=",
+  "5522219722d54ead29888de3eda8cd03966676682e9a58135be315fe891eb027",
+  [
+   "FujiSSL ECC Business Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "VTRtsxKNhnqFr7zV4V9AOqoyhK2RQ8rPOEvIH7uShVA=",
+  "55346db3128d867a85afbcd5e15f403aaa3284ad9143cacf384bc81fbb928550",
+  [
+   "GoGetSSL ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "VUzImrZskQ8zq13IGHYIDovNeG2p4c2S7V+A74FiJoQ=",
+  "554cc89ab66c910f33ab5dc81876080e8bcd786da9e1cd92ed5f80ef81622684",
+  [
+   "\u7eb3\u7f51 ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "VXaG8WOJDIeerycUKi/172jWyS0TrTMTpOCs+dvdVZM=",
+  "557686f163890c879eaf27142a2ff5ef68d6c92d13ad3313a4e0acf9dbdd5593",
+  [
+   "PSW GROUP (ECC) OV CA"
+  ],
+  true
+ ],
+ [
+  "VhkpYPIc6hzxBoJXf7ce0tr4mtJzcH+if3jwCKixZ6g=",
+  "56192960f21cea1cf10682577fb71ed2daf89ad273707fa27f78f008a8b167a8",
+  [
+   "WISeKey CertifyID Server ECC CA 2"
+  ],
+  true
+ ],
+ [
+  "VrZMiMWiKevkPo7Pv59P656TyE/PSgpqiVVIB+7pg9I=",
+  "56b64c88c5a229ebe43e8ecfbf9f4feb9e93c84fcf4a0a6a89554807eee983d2",
+  [
+   "TrustAsia ECC DV TLS CA G2"
+  ],
+  true
+ ],
+ [
+  "W3GhQPUDli3X3bC2rpWzAK5a9a4y6Oga3fEiMdSsWbc=",
+  "5b71a140f503962dd7ddb0b6ae95b300ae5af5ae32e8e81addf12231d4ac59b7",
+  [
+   "CTI ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "WBn6yHQKpmzXFlZmp92hV73p71SuDLIwooOX99zzGBs=",
+  "5819fac8740aa66cd7165666a7dda157bde9ef54ae0cb230a28397f7dcf3181b",
+  [
+   "Trustico ECC OV CA"
+  ],
+  true
+ ],
+ [
+  "WP9XnD6Mzq1Rfi6Wow1435AnbFh7wz9X46zcDZb0kVE=",
+  "58ff579c3e8ccead517e2e96a30d78df90276c587bc33f57e3acdc0d96f49151",
+  [
+   "XinNet ECC DV"
+  ],
+  true
+ ],
+ [
+  "WavFTPiAKmlGYUqrK6pToCjDxiEpoNAPMXa5dEGGoi0=",
+  "59abc54cf8802a6946614aab2baa53a028c3c62129a0d00f3176b9744186a22d",
+  [
+   "BitCert ECC Business Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "X/OBNem5p0x7OPL89xAfzyRtz9adiMw5nKLBPnwN4UA=",
+  "5ff38135e9b9a74c7b38f2fcf7101fcf246dcfd69d88cc399ca2c13e7c0de140",
+  [
+   "Certera ECC Client CA"
+  ],
+  true
+ ],
+ [
+  "X3vvFnzeF24bfjC5+n0GvHlHJSSVPr5+ajcoe+mUgLw=",
+  "5f7bef167cde176e1b7e30b9fa7d06bc79472524953ebe7e6a37287be99480bc",
+  [
+   "e-Szigno OV TLS CA 2025"
+  ],
+  true
+ ],
+ [
+  "X4MOqhXQM4obftW5dgADxiIIIaZwoNHvuYhRJq7eVe0=",
+  "5f830eaa15d0338a1b7ed5b9760003c6220821a670a0d1efb9885126aede55ed",
+  [
+   "e-Szigno Class3 CA 2017"
+  ],
+  true
+ ],
+ [
+  "X8neQBEE59FwUX4NeU51A/B8u7LJlqDbZfjJOFVLzk0=",
+  "5fc9de401104e7d170517e0d794e7503f07cbbb2c996a0db65f8c938554bce4d",
+  [
+   "InCommon ECC Standard Assurance Client CA 2"
+  ],
+  true
+ ],
+ [
+  "XRZt2K5eMzbnk8zW3rlDR0GCXUEJvS7jABGFEtXfJc0=",
+  "5d166dd8ae5e3336e793ccd6deb9434741825d4109bd2ee300118512d5df25cd",
+  [
+   "TBS Internet ECC Secure Email CA 4"
+  ],
+  true
+ ],
+ [
+  "XmuaPGGLJTHOHi+UMbaLYNSGsmun3VCxmY6w4RyyJuM=",
+  "5e6b9a3c618b2531ce1e2f9431b68b60d486b26ba7dd50b1998eb0e11cb226e3",
+  [
+   "Verokey Secure Web ECC"
+  ],
+  true
+ ],
+ [
+  "XxwXFeAhoV94cB2wpw1cfCsPS8BPvJevCyCobm4QKxg=",
+  "5f1c1715e021a15f78701db0a70d5c7c2b0f4bc04fbc97af0b20a86e6e102b18",
+  [
+   "e-Szigno DV TLS CA 2023"
+  ],
+  true
+ ],
+ [
+  "XyodbDLzN0yp63I67N9JKajdWDFEOhrdzgg3hIfeExM=",
+  "5f2a1d6c32f3374ca9eb723aecdf4929a8dd5831443a1addce08378487de1313",
+  [
+   "Secure Site Pro Extended Validation ECC CA G2"
+  ],
+  true
+ ],
+ [
+  "Y08hSYf9OdhKAGME14XuWUxmQaPENh7XTciOu54/cJM=",
+  "634f214987fd39d84a006304d785ee594c6641a3c4361ed74dc88ebb9e3f7093",
+  [
+   "Encryption Everywhere ECC DV TLS CA"
+  ],
+  true
+ ],
+ [
+  "Y3T7lg2R79P7zrzmvrbB6dN992rW1eriHtL5tGc3AJA=",
+  "6374fb960d91efd3fbcebce6beb6c1e9d37df76ad6d5eae21ed2f9b467370090",
+  [
+   "\u5b9d\u5854 ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "YH3gQW7+dkqR106QZabQ1Aj+6wtLuy70aAZpWreNcBc=",
+  "607de0416efe764a91d74e9065a6d0d408feeb0b4bbb2ef46806695ab78d7017",
+  [
+   "COMODO ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "YUjFyuQK3Sa5iGXuitIqguBGtB0x/Lr2rwEwdRQVZWA=",
+  "6148c5cae40add26b98865ee8ad22a82e046b41d31fcbaf6af01307514156560",
+  [
+   "WebNIC ECC Business Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "Ym+0KV9EAV6PC8waJvh5eI+QjQ/3STgXc+UH0obWlKM=",
+  "626fb4295f44015e8f0bcc1a26f879788f908d0ff749381773e507d286d694a3",
+  [
+   "SSLs.com ECC EV Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "Z5/2RtWXrCvvJsLXdZ4t9HEaVg21e9AhczULn9tmg4M=",
+  "679ff646d597ac2bef26c2d7759e2df4711a560db57bd02173350b9fdb668383",
+  [
+   "DigiCert Secure Site ECC CA-1"
+  ],
+  true
+ ],
+ [
+  "Z88H8nHx9myIVW+dnsUUbOxZMxxlvx8PsVn2Kc8Jqh0=",
+  "67cf07f271f1f66c88556f9d9ec5146cec59331c65bf1f0fb159f629cf09aa1d",
+  [
+   "TLC ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "ZJdAswo2skNR63cWRH9FQxVZhveGJM6dsPR+5sZsXe8=",
+  "649740b30a36b24351eb7716447f4543155986f78624ce9db0f47ee6c66c5def",
+  [
+   "One Sign ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "ZSagvDzjltLkewXEBuDxIzpW/dpVw1Juvvmd0hhkzdY=",
+  "6526a0bc3ce396d2e47b05c406e0f1233a56fdda55c3526ebef99dd21864cdd6",
+  [
+   "Sectigo Public Server Authentication CA DV E36"
+  ],
+  true
+ ],
+ [
+  "Zznygcd02s+GRBZdVzzLeU95XTr/tfE49F+r4OGfszM=",
+  "6739f281c774dacf8644165d573ccb794f795d3affb5f138f45fabe0e19fb333",
+  [
+   "cnWebTrust OV CA - ECC"
+  ],
+  true
+ ],
+ [
+  "a+SCFBMdXh0W+FGGIMQo7sUur1zyBw7unZ6Sh2EyoDU=",
+  "6be48214131d5e1d16f8518620c428eec52eaf5cf2070eee9d9e92876132a035",
+  [
+   "E-SAFER EXTENDED SSL ECC CA  [Run by the Issuer]"
+  ],
+  true
+ ],
+ [
+  "aDb4btQIVH2hsyd4IxUsJGinBpyh+phY6PF4IHasdAw=",
+  "6836f86ed408547da1b3277823152c2468a7069ca1fa9858e8f1782076ac740c",
+  [
+   "GeoTrust EV ECC CN CA G2"
+  ],
+  true
+ ],
+ [
+  "aHiHsS+GDvU6HIohOS7TvGJEdII8kUwN1A+SKoJCvo4=",
+  "687887b12f860ef53a1c8a21392ed3bc624474823c914c0dd40f922a8242be8e",
+  [
+   "e-Szigno Qualified TLS CA 2025"
+  ],
+  true
+ ],
+ [
+  "aR2lLJTtuXsfatNGx6c7M+Trg7y2r57G/lkZc/eWeTM=",
+  "691da52c94edb97b1f6ad346c7a73b33e4eb83bcb6af9ec6fe591973f7967933",
+  [
+   "cnTrus ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "atwg6ejpADR/jBbKnuSFzeAuVeHiQKJdUl2HSR0gLmU=",
+  "6adc20e9e8e900347f8c16ca9ee485cde02e55e1e240a25d525d87491d202e65",
+  [
+   "vTrus ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "b+19oqs3p2SuFTi303lM2HHDVhoyIuMrm8ch+Psh4fg=",
+  "6fed7da2ab37a764ae1538b7d3794cd871c3561a3222e32b9bc721f8fb21e1f8",
+  [
+   "GZCA ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "b/IMNNNv/FTbv+C7MMHsmjCkXCfwDWOhmqEFl5il9W0=",
+  "6ff20c34d36ffc54dbbfe0bb30c1ec9a30a45c27f00d63a19aa1059798a5f56d",
+  [
+   "GZCA ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "b1PGqLNenUqboErhHkw2CoCiRZMlZrKY+cLXFKJoxvA=",
+  "6f53c6a8b35e9d4a9ba04ae11e4c360a80a245932566b298f9c2d714a268c6f0",
+  [
+   "\u65f6\u4ee3\u4e92\u8054 ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "b4DdPS37e4mvyYbxFyRE322pWS7bjNGkMZCHChWzDz8=",
+  "6f80dd3d2dfb7b89afc986f1172444df6da9592edb8cd1a43190870a15b30f3f",
+  [
+   "ZDNS ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "bBw8NGREQQ6hbvtW88ZMe4pqG3sWlOyPQDpriakTOxs=",
+  "6c1c3c346444410ea16efb56f3c64c7b8a6a1b7b1694ec8f403a6b89a9133b1b",
+  [
+   "NtangledState ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "bG/mAgLzmbB80jXBvpxvQKGhaTqEhTOwu0ZYTc0LQ84=",
+  "6c6fe60202f399b07cd235c1be9c6f40a1a1693a848533b0bb46584dcd0b43ce",
+  [
+   "FJCA ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "bqmrs+PB9A+B92euE7tljq0Umt/lqmpZwgZdjHQqvgE=",
+  "6ea9abb3e3c1f40f81f767ae13bb658ead149adfe5aa6a59c2065d8c742abe01",
+  [
+   "Cloudflare Inc ECC CA-4"
+  ],
+  true
+ ],
+ [
+  "bzjbLG4lOPyzYixFbEQ90vuRtQ04e0wlcXN7/CMDiqo=",
+  "6f38db2c6e2538fcb3622c456c443dd2fb91b50d387b4c2571737bfc23038aaa",
+  [
+   "CertCenter Enterprise ECC OV CA"
+  ],
+  true
+ ],
+ [
+  "c/lAS/0MVqS7WjKq5s+FtVdR0AE5geDQhSnOKaUnwCk=",
+  "73f9404bfd0c56a4bb5a32aae6cf85b55751d0013981e0d08529ce29a527c029",
+  [
+   "XinChaCha Trust ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "cCndPU7dq5UVncQMg+TX+zJcqOqWsNfR5TdAa/4j6EM=",
+  "7029dd3d4eddab95159dc40c83e4d7fb325ca8ea96b0d7d1e537406bfe23e843",
+  [
+   "FujiSSL ECC Domain Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "cjGARjmhkHouKDtiSoO33a4uOH7XEfeIO5iVcVsVbb8=",
+  "7231804639a1907a2e283b624a83b7ddae2e387ed711f7883b9895715b156dbf",
+  [
+   "Aliyun ECC TLS OV G1"
+  ],
+  true
+ ],
+ [
+  "cqhRzi8REhuEGzBUyKQprjM/cUQ1eps7ANMNk6xHajM=",
+  "72a851ce2f11121b841b3054c8a429ae333f7144357a9b3b00d30d93ac476a33",
+  [
+   "Gehirn ECC Extended Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "dTVBbobQ2Ok+sZMKOKt0n9iYoBl2bqIUEkZMIKpowiU=",
+  "7535416e86d0d8e93eb1930a38ab749fd898a019766ea21412464c20aa68c225",
+  [
+   "CATrust ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "dWFnLHXuYjRMKQ9l9oYZaLE/FVNqQpqWS+WNxUo8yZQ=",
+  "7561672c75ee62344c290f65f6861968b13f15536a429a964be58dc54a3cc994",
+  [
+   "GeoSSL ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "daBIAnKdRIX3bqM85I6We7wBUh0DPycNFBMvYkXGX2Q=",
+  "75a04802729d4485f76ea33ce48e967bbc01521d033f270d14132f6245c65f64",
+  [
+   "WE3"
+  ],
+  true
+ ],
+ [
+  "df4BU+36qEmkjB2K0NlnnriyUqYwdm9JiwyAOrs/dqk=",
+  "75fe0153edfaa849a48c1d8ad0d9679eb8b252a630766f498b0c803abb3f76a9",
+  [
+   "WebNIC ECC Domain Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "dxXXi+wgMRVEkMxf8oNkW9S3knJacN3pyTKktpz6CO8=",
+  "7715d78bec2031154490cc5ff283645bd4b792725a70dde9c932a4b69cfa08ef",
+  [
+   "SSLs.com ECC DV Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "e/LnYj6EbmLYwRO5qdyty/gQTFyBfQ+w7wgqS7C4BxI=",
+  "7bf2e7623e846e62d8c113b9a9dcadcbf8104c5c817d0fb0ef082a4bb0b80712",
+  [
+   "\u5b9d\u5854 ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "e3IEaOGpsLZEaLwLdopvxxhE+s+GEhULFKHNOqFLL2o=",
+  "7b720468e1a9b0b64468bc0b768a6fc71844facf8612150b14a1cd3aa14b2f6a",
+  [
+   "cnWebTrust ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "eaO2CYne0UR24mxQ/6JggozyWb/ULAU3FSwGGKyc+iw=",
+  "79a3b60989ded14476e26c50ffa260828cf259bfd42c0537152c0618ac9cfa2c",
+  [
+   "Amazon ECDSA 256 S17"
+  ],
+  true
+ ],
+ [
+  "edRvoI2blHgW5tJPMn1jKahSfyAL6RZ265NbmlWZ2Zk=",
+  "79d46fa08d9b947816e6d24f327d6329a8527f200be91676eb935b9a5599d999",
+  [
+   "NtangledState ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "epA52XxQ9Mrum63GbS8dL1dkTIzeOueiCw6jHr7t/u8=",
+  "7a9039d97c50f4caee9badc66d2f1d2f57644c8cde3ae7a20b0ea31ebeedfeef",
+  [
+   "DigiCert Extended Validation CA-3 G3"
+  ],
+  true
+ ],
+ [
+  "fBELsva28hn0N50XbcZbAya0d7Zu7S6gjlqfyhkBMnw=",
+  "7c110bb2f6b6f219f4379d176dc65b0326b477b66eed2ea08e5a9fca1901327c",
+  [
+   "TLC ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "feNlXJvY8VyoEBoaAWw5dogzI8DXuIN8E9xWmKCPLKc=",
+  "7de3655c9bd8f15ca8101a1a016c3976883323c0d7b8837c13dc5698a08f2ca7",
+  [
+   "Omit Security ECC Domain Validation CA"
+  ],
+  true
+ ],
+ [
+  "fmCenho/93PqREjCITEp8fFzy55lRWOGXJCfhad7+kE=",
+  "7e609e9e1a3ff773ea4448c2213129f1f173cb9e654563865c909f85a77bfa41",
+  [
+   "XinChaCha Trust DV CA - ECC"
+  ],
+  true
+ ],
+ [
+  "g7Po5gl2edguSn1UNZLvQt/Ua+vBFH8qeWx8NfsPz+A=",
+  "83b3e8e6097679d82e4a7d543592ef42dfd46bebc1147f2a796c7c35fb0fcfe0",
+  [
+   "e-Szigno DV TLS CA 2026"
+  ],
+  true
+ ],
+ [
+  "gJ1It3GyfR5y0xbHIcRJPwjI6151kRqrGSR/W5v6jek=",
+  "809d48b771b27d1e72d316c721c4493f08c8eb5e75911aab19247f5b9bfa8de9",
+  [
+   "vTrus ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "gSA9/KMNprETaCYW04H1c/C4pZLOmXngQPXu5zcqRcM=",
+  "81203dfca30da6b113682616d381f573f0b8a592ce9979e040f5eee7372a45c3",
+  [
+   "Lidl & Kaufland Asia ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "gTWJCRcyOA0K6tgUJ2Lrj6HVbcMFSbqwalwLhja789E=",
+  "813589091732380d0aead8142762eb8fa1d56dc30549bab06a5c0b8636bbf3d1",
+  [
+   "Sectigo CN Public Server Authentication CA EV E31"
+  ],
+  true
+ ],
+ [
+  "gXehP87ukwK1hI7ZuoCGUFVeee8oPwN9F/lSos9o0ns=",
+  "8177a13fceee9302b5848ed9ba808650555e79ef283f037d17f952a2cf68d27b",
+  [
+   "Gehirn Managed Certification Authority - ECC DV"
+  ],
+  true
+ ],
+ [
+  "h0kIL7bhfK4ggAUXWnIiX53LXokZrPbXkMGmpMWDNeA=",
+  "8749082fb6e17cae208005175a72225f9dcb5e8919acf6d790c1a6a4c58335e0",
+  [
+   "XinChaCha Trust Client - ECC"
+  ],
+  true
+ ],
+ [
+  "hIyspf1ZWyfmS7ZOEhBNhGHOU6RFe3xq6HrgMqSZ30U=",
+  "848caca5fd595b27e64bb64e12104d8461ce53a4457b7c6ae87ae032a499df45",
+  [
+   "CATrust ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "hN8j8JnaY8WoonJHdr9CWMFJ/fEh8xq7ZeNGnaNUq0M=",
+  "84df23f099da63c5a8a2724776bf4258c149fdf121f31abb65e3469da354ab43",
+  [
+   "ZDNS ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "htzU8zBrdwmMNFLvW/ZzkFTZcn95rIZbtuXmmiR6prc=",
+  "86dcd4f3306b77098c3452ef5bf6739054d9727f79ac865bb6e5e69a247aa6b7",
+  [
+   "GeoTrust ECC CN CA G3"
+  ],
+  true
+ ],
+ [
+  "iEDE3x3qYk1A22s+oFPMI/sJ50fi0xXzNpI5zdVmxDg=",
+  "8840c4df1dea624d40db6b3ea053cc23fb09e747e2d315f3369239cdd566c438",
+  [
+   "TrustAsia ECC OV TLS CA G2"
+  ],
+  true
+ ],
+ [
+  "iv8ucwdV1mKbwmO3yMGnK8cJ1ua3fq0Naok9/5g742Y=",
+  "8aff2e730755d6629bc263b7c8c1a72bc709d6e6b77ead0d6a893dff983be366",
+  [
+   "RZTrust ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "jIPCyaqyK2YP2FQIBrUbOQC4hB/KBc7AGt5sx+dXkc4=",
+  "8c83c2c9aab22b660fd8540806b51b3900b8841fca05cec01ade6cc7e75791ce",
+  [
+   "cnWebTrust ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "jT8fGVx6BA9z4arxOCBTK2xfhH6Uhco7diQx+k5Yo38=",
+  "8d3f1f195c7a040f73e1aaf13820532b6c5f847e9485ca3b762431fa4e58a37f",
+  [
+   "Apple Public Server ECC CA 1 - G1"
+  ],
+  true
+ ],
+ [
+  "jZbAhIZLY/VXaUg543ryM1yrtpNaoYhhKDYzFdgzYb4=",
+  "8d96c084864b63f557694839e37af2335cabb6935aa1886128363315d83361be",
+  [
+   "CTI ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "k1gQL8NRZ015m0nj4FFjeaLnS+4AUN73CZi59bdhe5I=",
+  "9358102fc351674d799b49e3e0516379a2e74bee0050def70998b9f5b7617b92",
+  [
+   "Valid Certificadora ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "k3MPK1tcaioZPRi3ykYjlW4y6FX8Z1CDEQpNLBs9U2M=",
+  "93730f2b5b5c6a2a193d18b7ca4623956e32e855fc675083110a4d2c1b3d5363",
+  [
+   "Trustico ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "k53DKcmdvTrcweDtMvf/MKTy3iBxavrlU+riK2LCoiQ=",
+  "939dc329c99dbd3adcc1e0ed32f7ff30a4f2de20716afae553eae22b62c2a224",
+  [
+   "DigiCert Secure Site EV ECC CN CA G3"
+  ],
+  true
+ ],
+ [
+  "k5mlhqxcFc+cb0nNpLyym3e1yVLu33JKb1dKa+MuMjg=",
+  "9399a586ac5c15cf9c6f49cda4bcb29b77b5c952eedf724a6f574a6be32e3238",
+  [
+   "OneSignSSL ECC OV Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "kBeSHIIDWmTV6+DjYK+0duH8nnHfDuscswGX/D/mFyc=",
+  "9017921c82035a64d5ebe0e360afb476e1fc9e71df0eeb1cb30197fc3fe61727",
+  [
+   "Amazon ECDSA 256 S11"
+  ],
+  true
+ ],
+ [
+  "kEvE4xQYECEBZZbJ2lKWtjIdzwcU8ZdzVfgbkYsKOF8=",
+  "904bc4e314181021016596c9da5296b6321dcf0714f1977355f81b918b0a385f",
+  [
+   "iTrust ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+  "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+  [
+   "WE1"
+  ],
+  true
+ ],
+ [
+  "kMFHAfR4b2U/8eFzUzC98IWCVy6jfhYT7KhWmUMfFZc=",
+  "90c14701f4786f653ff1e1735330bdf08582572ea37e1613eca85699431f1597",
+  [
+   "ZoTrus ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "kPPyZ8CjU4rPrllrvwOPbIajG68UvqRyfscPbsFV0hg=",
+  "90f3f267c0a3538acfae596bbf038f6c86a31baf14bea4727ec70f6ec155d218",
+  [
+   "PSW GROUP (ECC) Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "kRGhnbdY7rR4yOa8G3EFT4gmen6uTLPFQPPk/s1vl+M=",
+  "9111a19db758eeb478c8e6bc1b71054f88267a7eae4cb3c540f3e4fecd6f97e3",
+  [
+   "USERTrust ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "kT/gnxnm88DZcFflMXkoWCVHV2kU0m/AIAWWwR0E1a0=",
+  "913fe09f19e6f3c0d97057e5317928582547576914d26fc0200596c11d04d5ad",
+  [
+   "cnWebTrust DV CA - ECC"
+  ],
+  true
+ ],
+ [
+  "kVjrK6V1JscLjPoduH7ECVQLKek+gB3MuQ9evhN9eNI=",
+  "9158eb2ba57526c70b8cfa1db87ec409540b29e93e801dccb90f5ebe137d78d2",
+  [
+   "TrustAsia ECC OV TLS CA G3"
+  ],
+  true
+ ],
+ [
+  "khm/+KphnPlXjmlGYOIskARrZpM8Wv4aciNlPkQqoU8=",
+  "9219bff8aa619cf9578e694660e22c90046b66933c5afe1a7223653e442aa14f",
+  [
+   "CATrust ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "l03AMxIZai8wvW2nrYEfG/5pj3/oGL2PS1/B5kv47yg=",
+  "974dc03312196a2f30bd6da7ad811f1bfe698f7fe818bd8f4b5fc1e64bf8ef28",
+  [
+   "BitCert ECC Domain Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "lGB7vG/pOqUpHiqWKO7WQg8lfxBsfGVE0yulTTjMgJg=",
+  "94607bbc6fe93aa5291e2a9628eed6420f257f106c7c6544d32ba54d38cc8098",
+  [
+   "GENIOUS ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "lVUzVQgp60SlPl4E5/Nd7GLlg0qdQkgNz39YIr8YwFI=",
+  "955533550829eb44a53e5e04e7f35dec62e5834a9d42480dcf7f5822bf18c052",
+  [
+   "Sectigo Public Server Authentication CA EV E36"
+  ],
+  true
+ ],
+ [
+  "lWWQdyVGS+C/9EsSMvhe6GKpoNmduXG6IDRKr0FDHVg=",
+  "9565907725464be0bff44b1232f85ee862a9a0d99db971ba20344aaf41431d58",
+  [
+   "Amazon ECDSA 256 Root EU M1"
+  ],
+  true
+ ],
+ [
+  "lgGsy3PJaGFKmllriTwxXP1WjvJQVzZ7Dk5r9/NOr2I=",
+  "9601accb73c968614a9a596b893c315cfd568ef25057367b0e4e6bf7f34eaf62",
+  [
+   "Amazon ECDSA 256 S16"
+  ],
+  true
+ ],
+ [
+  "liigm1txiAcjWn1yZ3olhYNZOL4miZlxeejJOI9WB2o=",
+  "9628a09b5b718807235a7d72677a2585835938be2689997179e8c9388f56076a",
+  [
+   "\u65f6\u4ee3\u4e92\u8054 ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "ljUnYjVBy0mvbfWJdhWfQmd/OGXEqZ6sBA+BZTbrSVY=",
+  "963527623541cb49af6df58976159f42677f3865c4a99eac040f816536eb4956",
+  [
+   "DigiCert Secure Site Pro ECC CN CA G3"
+  ],
+  true
+ ],
+ [
+  "lyXQLG/81tHkNq6AspMb9zMj2vhe29x5k/iuxJHpsms=",
+  "9725d02c6ffcd6d1e436ae80b2931bf73323daf85edbdc7993f8aec491e9b26b",
+  [
+   "Amazon ECDSA 256 M02"
+  ],
+  true
+ ],
+ [
+  "mNwjQopDrwPw+EeC7zhGl8k8vLMF9/cmVrlMsu0Wc0I=",
+  "98dc23428a43af03f0f84782ef384697c93cbcb305f7f72656b94cb2ed167342",
+  [
+   "Izenpe ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "mpDMzjSYAgr+a1VhfWcSLkk3xG29zzCRDJISnBodNVg=",
+  "9a90ccce3498020afe6b55617d67122e4937c46dbdcf30910c92129c1a1d3558",
+  [
+   "DigiCert Secure Site ECC CN CA G3"
+  ],
+  true
+ ],
+ [
+  "muxyP5uc2y+9UqKqr6vb6FY0Ua8xHVZ/kWbaHnVKP1g=",
+  "9aec723f9b9cdb2fbd52a2aaafabdbe8563451af311d567f9166da1e754a3f58",
+  [
+   "TuringSign ECC Secure CA 3"
+  ],
+  true
+ ],
+ [
+  "mvDk29Evac4Vaf03g4b8BtZ3RcKe3AmNzvM1VkYstOg=",
+  "9af0e4dbd12f69ce1569fd378386fc06d67745c29edc098dcef33556462cb4e8",
+  [
+   "Site Blindado ECC Domain Validation Secure Server CA 3"
+  ],
+  true
+ ],
+ [
+  "n1YPY8Ti7rYCSby4MmR9DeR3IP0aVq5gADTe3SJno/E=",
+  "9f560f63c4e2eeb60249bcb832647d0de47720fd1a56ae600034dedd2267a3f1",
+  [
+   "GZCA ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "n7hDO7kmTyPDfTRqy8j+iiSjDEOGIK3OwmTa3M6bPU8=",
+  "9fb8433bb9264f23c37d346acbc8fe8a24a30c438620adcec264dadcce9b3d4f",
+  [
+   "CATrust ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "n9+nIppFPitMLMz8aPhtwnV6J26d8nIDdJeQt6Eubds=",
+  "9fdfa7229a453e2b4c2cccfc68f86dc2757a276e9df27203749790b7a12e6ddb",
+  [
+   "RZTrust ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "nMY4vuFVgfkmWBODcb+TSGhs4sivegdluGYPGdmc+ac=",
+  "9cc638bee15581f92658138371bf9348686ce2c8af7a0765b8660f19d99cf9a7",
+  [
+   "GEANT OV ECC CA 4"
+  ],
+  true
+ ],
+ [
+  "ndA5hqJ9Aa4ZR5DG3UE9kBjFafFAL1DM6xUT985652Q=",
+  "9dd03986a27d01ae194790c6dd413d9018c569f1402f50cceb1513f7ce7ae764",
+  [
+   "DigiCert QV G3 Qualified BE itsme RIV ECC P256 SHA256 2025 CA1"
+  ],
+  true
+ ],
+ [
+  "nmwS+6a3D/YffnDJls0BP66zEmKWhaqiY2XS8/q/+KM=",
+  "9e6c12fba6b70ff61f7e70c996cd013faeb312629685aaa26365d2f3fabff8a3",
+  [
+   "XServer ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "nzYOlulDufoKXDgcAhC63BnT5t74/zG2ZFweTlq2pTA=",
+  "9f360e96e943b9fa0a5c381c0210badc19d3e6def8ff31b6645c1e4e5ab6a530",
+  [
+   "GEANT eScience SSL ECC CA 4"
+  ],
+  true
+ ],
+ [
+  "o8jSKYnZ4cIl25VeoBI0BHOxdBD0D7SIKwD4vxNYiN8=",
+  "a3c8d22989d9e1c225db955ea012340473b17410f40fb4882b00f8bf135888df",
+  [
+   "SSL2BUY EMEA ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "oARzv0l1Eo/Mizi/3scY3T6AQ1Zfy7sDSJO+oLT0O0g=",
+  "a00473bf4975128fcc8b38bfdec718dd3e8043565fcbbb034893bea0b4f43b48",
+  [
+   "Gehirn Managed Certification Authority - ECC OV"
+  ],
+  true
+ ],
+ [
+  "oL+edDYMNspTZ56qRMqXiuFGfPyMiVP3OWE0pkDfuMA=",
+  "a0bf9e74360c36ca53679eaa44ca978ae1467cfc8c8953f7396134a640dfb8c0",
+  [
+   "Site Blindado ECC Extended Validation Secure Server CA 3"
+  ],
+  true
+ ],
+ [
+  "oSp7zLM2UdmSs3L+sF5vVgDPO3AMbxo2i3f5JYu4BYI=",
+  "a12a7bccb33651d992b372feb05e6f5600cf3b700c6f1a368b77f9258bb80582",
+  [
+   "Trustico ECC EV CA"
+  ],
+  true
+ ],
+ [
+  "oVcY60K3TkY8gZAMPNEEsXZbMOmKEIxdPvqWYuXNrW4=",
+  "a15718eb42b74e463c81900c3cd104b1765b30e98a108c5d3efa9662e5cdad6e",
+  [
+   "e-Szigno Qualified SMIME CA 2023"
+  ],
+  true
+ ],
+ [
+  "oWD3L7oqjz3vUhAVyhQoyubwAtUDmmdDOlkahsKwP6M=",
+  "a160f72fba2a8f3def521015ca1428cae6f002d5039a67433a591a86c2b03fa3",
+  [
+   "Global Trust CA - OV (ECC)"
+  ],
+  true
+ ],
+ [
+  "oYahtwiYSA+UQxvZyZ7RxwucWspy5KqViCCBfupUjSE=",
+  "a186a1b70898480f94431bd9c99ed1c70b9c5aca72e4aa958820817eea548d21",
+  [
+   "TrustAsia ECC Secure Email CA G2"
+  ],
+  true
+ ],
+ [
+  "oYo9hFLoMunri3WRdgEd07J7XcD+WrfKOTckVulvO3s=",
+  "a18a3d8452e832e9eb8b759176011dd3b27b5dc0fe5ab7ca39372456e96f3b7b",
+  [
+   "XinChaCha Trust OV CA - ECC"
+  ],
+  true
+ ],
+ [
+  "og9uiCTdRwcFKbx11dQHwWx4x4btYdfYz4pKq5LpcoY=",
+  "a20f6e8824dd47070529bc75d5d407c16c78c786ed61d7d8cf8a4aab92e97286",
+  [
+   "GoGetSSL ECC EV CA"
+  ],
+  true
+ ],
+ [
+  "oiaR8GIYxaQd6mHZx4jKE7XkA9o6Y3qvgDshcaJWmZk=",
+  "a22691f06218c5a41dea61d9c788ca13b5e403da3a637aaf803b2171a2569999",
+  [
+   "TrustAsia ECC Secure Email CA 3"
+  ],
+  true
+ ],
+ [
+  "otOvJasPYgQvgqNWW2W9k9P+pDM5qrUBTOBqPCJOMYU=",
+  "a2d3af25ab0f62042f82a3565b65bd93d3fea43339aab5014ce06a3c224e3185",
+  [
+   "ZeroSSL ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "otXvH+CXH+kHkNE2FCYW28bImoPMJHyqFuLj9rf2eeg=",
+  "a2d5ef1fe0971fe90790d136142616dbc6c89a83cc247caa16e2e3f6b7f679e8",
+  [
+   "E-SAFER CYBERSECURITY ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "p+IfooCy5AyqfDywfyiztL9Dkl/Fq0N28AU/8ZStlQY=",
+  "a7e21fa280b2e40caa7c3cb07f28b3b4bf43925fc5ab4376f0053ff194ad9506",
+  [
+   "iTrust ECC EV SSL CA"
+  ],
+  true
+ ],
+ [
+  "pJxjodLJbnAgcHt9MNFsEIq5/2tWVNeIo2xYSRJE4SE=",
+  "a49c63a1d2c96e7020707b7d30d16c108ab9ff6b5654d788a36c58491244e121",
+  [
+   "sslTrus (ECC) OV CA"
+  ],
+  true
+ ],
+ [
+  "pWCBHKjX+mf/nNSDDpwm9vqfuBs5VYDTxKCuqR5Yr3o=",
+  "a560811ca8d7fa67ff9cd4830e9c26f6fa9fb81b395580d3c4a0aea91e58af7a",
+  [
+   "One Sign ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "pokZJoWCSdNKhUx+dbCVww+n+1DpquGWNzaBqA5Fsd4=",
+  "a6891926858249d34a854c7e75b095c30fa7fb50e9aae196373681a80e45b1de",
+  [
+   "Valid Certificadora ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "q3HEl0t8WGvcKc8ZL0/kp8zVlBUNw+3w499a7ZsHJ2Q=",
+  "ab71c4974b7c586bdc29cf192f4fe4a7ccd594150dc3edf0e3df5aed9b072764",
+  [
+   "TBS ECC Organization Validation Secure Server CA 4"
+  ],
+  true
+ ],
+ [
+  "q6ASqDW7KvwqyTSX/m1w95QebvKZnwudV//ETDG8YTc=",
+  "aba012a835bb2afc2ac93497fe6d70f7941e6ef2999f0b9d57ffc44c31bc6137",
+  [
+   "CertCloud ECC OV TLS CA"
+  ],
+  true
+ ],
+ [
+  "qQRNITmx6rId6M5fHfhGAzNeUUoSysZhDOocyWhMQ6E=",
+  "a9044d2139b1eab21de8ce5f1df84603335e514a12cac6610cea1cc9684c43a1",
+  [
+   "XServer ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "qRljobbFF+2kB/4oZYA25dV32bA4Sf1gaNOXwEukVzo=",
+  "a91963a1b6c517eda407fe28658036e5d577d9b03849fd6068d397c04ba4573a",
+  [
+   "SSL2BUY EMEA ECC Domain Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "qSizb9i49llI7pUZp1+Y6gXcrABhDgM+8a1v9VWvTnY=",
+  "a928b36fd8b8f65948ee9519a75f98ea05dcac00610e033ef1ad6ff555af4e76",
+  [
+   "Gehirn Managed Certification Authority - ECC EV"
+  ],
+  true
+ ],
+ [
+  "qaGgP6zdlL/vHNs7F1JoC4tyJv8eGtwjguHkPQZ2HYg=",
+  "a9a1a03facdd94bfef1cdb3b1752680b8b7226ff1e1adc2382e1e43d06761d88",
+  [
+   "Trusted Secure ECC Certificate Authority DV"
+  ],
+  true
+ ],
+ [
+  "qc4sSFb8jst71NCzSxKNGPWxFa79c8+sP8AfecBlAto=",
+  "a9ce2c4856fc8ecb7bd4d0b34b128d18f5b115aefd73cfac3fc01f79c06502da",
+  [
+   "Verokey Verified Business (ECC)"
+  ],
+  true
+ ],
+ [
+  "qd9EIyfp7CEtbkxafeyYAuC/8wQBWqGZflkLznwnuyc=",
+  "a9df442327e9ec212d6e4c5a7dec9802e0bff304015aa1997e590bce7c27bb27",
+  [
+   "e-Szigno Qualified TLS CA 2018"
+  ],
+  true
+ ],
+ [
+  "qk3cnu1avJacTvFxrZGIIPiymx+oSzPLYsolI21B5Vc=",
+  "aa4ddc9eed5abc969c4ef171ad918820f8b29b1fa84b33cb62ca25236d41e557",
+  [
+   "Trusted Secure ECC Certificate Authority"
+  ],
+  true
+ ],
+ [
+  "qqgQ1iitO8P7qmUpjGzqlXoRXwuoMdE49aK6o3eCfjM=",
+  "aaa810d628ad3bc3fbaa65298c6cea957a115f0ba831d138f5a2baa377827e33",
+  [
+   "TuringSign ECC Secure CA 2"
+  ],
+  true
+ ],
+ [
+  "r7xCTXIT+QWYjyxg+QtDiWm+o+0SPzjo9qjik4pHEhA=",
+  "afbc424d7213f905988f2c60f90b438969bea3ed123f38e8f6a8e2938a471210",
+  [
+   "TBS X509 CA Persona 3 (ECC)"
+  ],
+  true
+ ],
+ [
+  "rNH6i5ri8t7Dp0rH9MM0vEY/SyEWulZAylWwdNq8LQo=",
+  "acd1fa8b9ae2f2dec3a74ac7f4c334bc463f4b2116ba5640ca55b074dabc2d0a",
+  [
+   "CATrust ECC Secure Email CA 2"
+  ],
+  true
+ ],
+ [
+  "rRCcVnsdFf0gZMZPSpg45aZLJZQiBue7/lfk+Wxy+LM=",
+  "ad109c567b1d15fd2064c64f4a9838e5a64b25942206e7bbfe57e4f96c72f8b3",
+  [
+   "Cloudflare TLS Issuing ECC CA 2"
+  ],
+  true
+ ],
+ [
+  "rTRi0OMMsWcdMjzm7/ul5cmMkqVN7jui8CNXJREPeGM=",
+  "ad3462d0e30cb1671d323ce6effba5e5c98c92a54dee3ba2f0235725110f7863",
+  [
+   "Verokey High Assurance Business (ECC)"
+  ],
+  true
+ ],
+ [
+  "rV9R8mlMRJRagxoykbSDDNA73L2G7T4llh3vYjKsx60=",
+  "ad5f51f2694c44945a831a3291b4830cd03bdcbd86ed3e25961def6232acc7ad",
+  [
+   "TrustAsia ECC EV TLS CA G3"
+  ],
+  true
+ ],
+ [
+  "rYhp+cXTMtrastq0z/cB6bdqkXAleWeAfwJUCvBPVtw=",
+  "ad8869f9c5d332dadab2dab4cff701e9b76a9170257967807f02540af04f56dc",
+  [
+   "Sectigo ECC Client Authentication and Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "rZ0EUkwE69D9bTVNtsrhhnl5W1kn6ESdEyPNEWYNVis=",
+  "ad9d04524c04ebd0fd6d354db6cae18679795b5927e8449d1323cd11660d562b",
+  [
+   "Verokey ECC Extended Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "s2MUPnrFQWqodG9MAwrEqGZip+I0MUwxn8ap+jQjfUM=",
+  "b363143e7ac5416aa8746f4c030ac4a86662a7e234314c319fc6a9fa34237d43",
+  [
+   "GeoSSL ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "sEyPWVIsVEo3W9V1q3z6ULG/LVmo8eeo52gRnS6gKEU=",
+  "b04c8f59522c544a375bd575ab7cfa50b1bf2d59a8f1e7a8e768119d2ea02845",
+  [
+   "Amazon ECDSA 256 S12"
+  ],
+  true
+ ],
+ [
+  "sHnhNNcEZAQ0U5qyqTUj5LjSA8SG8NfF7zS/jwKtxLc=",
+  "b079e134d704640434539ab2a93523e4b8d203c486f0d7c5ef34bf8f02adc4b7",
+  [
+   "Thawte EV ECC CA 2018"
+  ],
+  true
+ ],
+ [
+  "scuMyj9NwSFH70ot/DBsYulkVhwaNFAbwDAK6FaE+io=",
+  "b1cb8cca3f4dc12147ef4a2dfc306c62e964561c1a34501bc0300ae85684fa2a",
+  [
+   "PSW GROUP (ECC) EV CA"
+  ],
+  true
+ ],
+ [
+  "sf3Yud/Apg9n2jfGtAeobG54M6QqNKhIAxXXaTc9YJc=",
+  "b1fdd8b9dfc0a60f67da37c6b407a86c6e7833a42a34a8480315d769373d6097",
+  [
+   "Gehirn ECC Domain Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "siFWwL8GHh0KXgWfKS8Gt9laNL7edvX8IB7dl6zLe+o=",
+  "b22156c0bf061e1d0a5e059f292f06b7d95a34bede76f5fc201edd97accb7bea",
+  [
+   "Trustico ECC DV CA"
+  ],
+  true
+ ],
+ [
+  "sqcbX06vXKcQ/vgUx/4ndM8WfQre2HU5G1O8p5wLFb4=",
+  "b2a71b5f4eaf5ca710fef814c7fe2774cf167d0aded875391b53bca79c0b15be",
+  [
+   "FujiSSL ECC Organization Validation Secure Server CA 2"
+  ],
+  true
+ ],
+ [
+  "t+n6n5UfHFL4YcFt0jlTxzlCbc7EExvcphkEfXCnHXs=",
+  "b7e9fa9f951f1c52f861c16dd23953c739426dcec4131bdca619047d70a71d7b",
+  [
+   "iTrust ECC EV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "tB0GG0pENi6tPYPDODNkdWRmTlCtoWmE5DV0ISTqGUM=",
+  "b41d061b4a44362ead3d83c33833647564664e50ada16984e435742124ea1943",
+  [
+   "Valid Certificadora ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "tIc+ueGQP/yIjB2PbHsFGIuXvY4rW8B25tpUOOaGcK4=",
+  "b4873eb9e1903ffc888c1d8f6c7b05188b97bd8e2b5bc076e6da5438e68670ae",
+  [
+   "Certera ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "tMfg7Fo2Cq1tZyZLF7qjiWh+5J3kMiUXlIyn4Vr5nX4=",
+  "b4c7e0ec5a360aad6d67264b17baa389687ee49de4322517948ca7e15af99d7e",
+  [
+   "Sectigo ECC Extended Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "tbnWlmtVSEavKTtABU3v0aeisdNi3iLXhpU10YWnzRw=",
+  "b5b9d6966b554846af293b40054defd1a7a2b1d362de22d7869535d185a7cd1c",
+  [
+   "TrustAsia ECC OV TLS Pro CA G3"
+  ],
+  true
+ ],
+ [
+  "ty8G1Vg0YP5ko08pK+aWhIrXQdPC95ObPQr5ckgmEno=",
+  "b72f06d5583460fe64a34f292be696848ad741d3c2f7939b3d0af9724826127a",
+  [
+   "ZoTrus ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "v7s8gnnUIPgE/G0J6878I42tOsH3uq3oEiIBuxWKvb0=",
+  "bfbb3c8279d420f804fc6d09ebcefc238dad3ac1f7baade8122201bb158abdbd",
+  [
+   "GoGetSSL ECC DV CA"
+  ],
+  true
+ ],
+ [
+  "vGWHDv3c5uWX9MstccpRyk3qE3Ggzc4VBMI00QaToQE=",
+  "bc65870efddce6e597f4cb2d71ca51ca4dea1371a0cdce1504c234d10693a101",
+  [
+   "E-SAFER CYBERSECURITY ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "vh78KSg1Ry4NaqGDV10w/cTb9VH3BQUZoCWNa93W/EY=",
+  "be1efc292835472e0d6aa183575d30fdc4dbf551f7050519a0258d6bddd6fc46",
+  [
+   "WE2"
+  ],
+  true
+ ],
+ [
+  "vjKVj54qS0DDdeD0OJ1UYEfRr3NvN4Z5QRmAX66bxB8=",
+  "be32958f9e2a4b40c375e0f4389d546047d1af736f3786794119805fae9bc41f",
+  [
+   "USERTrust ECC Client Authentication and Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "vnCogm4QYze/Bc9r88xdA6NTQY74p4BAz2w5gxkLG2M=",
+  "be70a8826e106337bf05cf6bf3cc5d03a353418ef8a78040cf6c3983190b1b63",
+  [
+   "DigiCert High Assurance TLS Hybrid ECC SHA256 2020 CA1"
+  ],
+  true
+ ],
+ [
+  "vqerAqvFBz+pP0lY3LKc96jOLcWu//imbw0SS3qBch8=",
+  "bea7ab02abc5073fa93f4958dcb29cf7a8ce2dc5aefff8a66f0d124b7a81721f",
+  [
+   "e-Szigno Pseudonymous CA 2017"
+  ],
+  true
+ ],
+ [
+  "w3AtoaaSXYPqb1TsGo/9oy4XK6BVtqlDka3p7k0WzMQ=",
+  "c3702da1a6925d83ea6f54ec1a8ffda32e172ba055b6a94391ade9ee4d16ccc4",
+  [
+   "iTrust ECC Secure Email CA 2"
+  ],
+  true
+ ],
+ [
+  "wJUIwtfbQyb8AQ8i7WNkx5y7MTHHrQ3ILlCihfqdp+I=",
+  "c09508c2d7db4326fc010f22ed6364c79cbb3131c7ad0dc82e50a285fa9da7e2",
+  [
+   "WebNIC ECC Extended Validation Secure Site CA"
+  ],
+  true
+ ],
+ [
+  "wrLyo4CzGSQfCr2/rJdM0DY4+tzOEaHzlhPXRX18VaM=",
+  "c2b2f2a380b319241f0abdbfac974cd03638fadcce11a1f39613d7457d7c55a3",
+  [
+   "cnTrus ECC OV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "x0Qkm6r8fuJiMuEHBtboy+jaDQ3y8uK8pyXK/03E2Ts=",
+  "c744249baafc7ee26232e10706d6e8cbe8da0d0df2f2e2bca725caff4dc4d93b",
+  [
+   "cPanel ECC Domain Validation Secure Server CA 3"
+  ],
+  true
+ ],
+ [
+  "x9rdz7WXOhNwDB/vccBkt66zVPn9EqlDFEDj0tN29TE=",
+  "c7daddcfb5973a13700c1fef71c064b7aeb354f9fd12a9431440e3d2d376f531",
+  [
+   "GEANT Personal ECC CA 4"
+  ],
+  true
+ ],
+ [
+  "xCMMYR3gJFQnitpDtGyg+d9TZGinD3X+sI20EDu4xJ8=",
+  "c4230c611de02454278ada43b46ca0f9df536468a70f75feb08db4103bb8c49f",
+  [
+   "Amazon ECDSA 256 S15"
+  ],
+  true
+ ],
+ [
+  "xRlR8ueWVUrewXICZZUfdIrWM9DLCEhfStAMs2uRheM=",
+  "c51951f2e796554adec1720265951f748ad633d0cb08485f4ad00cb36b9185e3",
+  [
+   "Omit Security ECC Client Authentication and Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "xgkVHlf2XyODr7l+8b1HSx2m/0yRG8ZF5HdfiYwDwaY=",
+  "c609151e57f65f2383afb97ef1bd474b1da6ff4c911bc645e4775f898c03c1a6",
+  [
+   "TrustAsia ECC EV TLS Pro CA G3"
+  ],
+  true
+ ],
+ [
+  "xv7dCbrP8wHBsu6nM9L8H2xRIbRR88fSoJgRLCWMrHg=",
+  "c6fedd09bacff301c1b2eea733d2fc1f6c5121b451f3c7d2a098112c258cac78",
+  [
+   "\u7eb3\u7f51 ECC Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "xwyjb5aN7tSRWj02XSZa2cKGLxXLdKHUBfLT/7twjhQ=",
+  "c70ca36f968deed4915a3d365d265ad9c2862f15cb74a1d405f2d3ffbb708e14",
+  [
+   "ZeroSSL ECC DV SSL CA 2"
+  ],
+  true
+ ],
+ [
+  "xzMnBuSSxUgU4xgmdUiTTvMW7Yowdco+8aunlQ1aSJk=",
+  "c7332706e492c54814e318267548934ef316ed8a3075ca3ef1aba7950d5a4899",
+  [
+   "BJCA OV SSL CA2 G3"
+  ],
+  false
+ ],
+ [
+  "yE/naogfFzNf/bv3qdwlxZJxaARkFaKc5DZu2mp6Q34=",
+  "c84fe76a881f17335ffdbbf7a9dc25c5927168046415a29ce4366eda6a7a437e",
+  [
+   "DigiCert Basic EV ECC CN CA G2"
+  ],
+  true
+ ],
+ [
+  "zAapL0Pdak7Psp8wzFwZdLaSAHqvXda8mjYxX+jRD4s=",
+  "cc06a92f43dd6a4ecfb29f30cc5c1974b692007aaf5dd6bc9a36315fe8d10f8b",
+  [
+   "Izenpe ECC OV SSL CA"
+  ],
+  true
+ ],
+ [
+  "zQ/SLNg/h/U/OTLMb3XQLYnyHZ7Y7Hk6/xyTVTSQekc=",
+  "cd0fd22cd83f87f53f3932cc6f75d02d89f21d9ed8ec793aff1c935534907a47",
+  [
+   "TrustAsia ECC OV TLS Pro CA G2"
+  ],
+  true
+ ],
+ [
+  "zWWzic6NajzDYmdUGim/cTkcA88HtIi7aWRbwgP9kKU=",
+  "cd65b389ce8d6a3cc36267541a29bf71391c03cf07b488bb69645bc203fd90a5",
+  [
+   "OneSignSSL ECC EV Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "zXnZgoAPwPjgZnOjAfbxXWVY9Gptx/WI6N7kug6MbSE=",
+  "cd79d982800fc0f8e06673a301f6f15d6558f46a6dc7f588e8dee4ba0e8c6d21",
+  [
+   "\u7eb3\u7f51 ECC Organization Validation Secure Server CA"
+  ],
+  true
+ ],
+ [
+  "zdcn7aFVDOpjk4ry7Di1KqCcZhqCF7892ueBmfuRY2g=",
+  "cdd727eda1550cea63938af2ec38b52aa09c661a8217bf3ddae78199fb916368",
+  [
+   "TrustSign ECC OV CA"
+  ],
+  true
+ ],
+ [
+  "znavVbQeyZVgAMRBfl/At7oscqmMOrTOPHCIBWmuLTI=",
+  "ce76af55b41ec9956000c4417e5fc0b7ba2c72a98c3ab4ce3c70880569ae2d32",
+  [
+   "TLC ECC DV SSL CA"
+  ],
+  true
+ ],
+ [
+  "zohU4uap0ZYaGxznYnSZfimXMiL0fPpOwF3CBDSo608=",
+  "ce8854e2e6a9d1961a1b1ce76274997e29973222f47cfa4ec05dc20434a8eb4f",
+  [
+   "e-Szigno Qualified QCP CA 2017"
+  ],
+  true
+ ],
+ [
+  "ztEQWck30AphjrV693Uu+2ykUUMpLPaPTr3q8O6AbrA=",
+  "ced11059c937d00a618eb57af7752efb6ca45143292cf68f4ebdeaf0ee806eb0",
+  [
+   "COMODO ECC Client Authentication and Secure Email CA"
+  ],
+  true
+ ],
+ [
+  "zuRQp+iYZxMyj8bp4pFJtJ30vMQId6DXMagFWZ9jfmU=",
+  "cee450a7e8986713328fc6e9e29149b49df4bcc40877a0d731a805599f637e65",
+  [
+   "CertCenter Enterprise ECC DV CA"
+  ],
+  true
+ ]
+]
