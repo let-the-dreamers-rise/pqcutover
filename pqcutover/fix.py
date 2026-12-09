@@ -10,16 +10,25 @@ from . import cadb, kex, pins
 HYBRID = {"go": "tls.X25519MLKEM768", "colon": "X25519MLKEM768", "java": "X25519MLKEM768", "caddy": "x25519mlkem768"}
 
 
-def _prepend_list(rule, g):
+def _go_hybrid_for(g, go_minor):
+    """NIST-only lists keep NIST: SecP256r1MLKEM768 / SecP384r1MLKEM1024 (Go >= 1.26)."""
+    if "X25519" in g or go_minor < 26:
+        return "tls.X25519MLKEM768"
+    first = re.search(r"tls\.(CurveP\d+)", g)
+    return "tls.SecP384r1MLKEM1024" if first and first.group(1) in ("CurveP384", "CurveP521") else "tls.SecP256r1MLKEM768"
+
+
+def _prepend_list(rule, g, go_minor=24):
     s = g
     if rule == "go-curvepreferences":
+        h = _go_hybrid_for(g, go_minor)
         # keep the original whitespace layout: insert before the first non-space char
         m = re.match(r"(\s*)", s)
         lead = m.group(1)
         if "\n" in lead:
             indent = lead.split("\n")[-1]
-            return lead + "tls.X25519MLKEM768,\n" + indent + s[len(lead):]
-        return lead + "tls.X25519MLKEM768, " + s[len(lead):]
+            return lead + h + ",\n" + indent + s[len(lead):]
+        return lead + h + ", " + s[len(lead):]
     if rule in ("nginx-ssl_ecdh_curve", "apache-groups", "haproxy-curves", "openssl-cnf-groups"):
         return "X25519MLKEM768:" + s
     if rule == "node-ecdhCurve":
@@ -36,6 +45,18 @@ def _prepend_list(rule, g):
         m = re.search(r"\n(\s*)-\s*", s)
         return "\n" + m.group(1) + "- X25519MLKEM768" + s
     return None
+
+
+def go_minor(root, path):
+    d = os.path.dirname(os.path.join(root, path))
+    while True:
+        gm = os.path.join(d, "go.mod")
+        if os.path.exists(gm):
+            m = re.search(r"^go\s+1\.(\d+)", open(gm).read(), re.M)
+            return int(m.group(1)) if m else 0
+        if os.path.abspath(d) == os.path.abspath(root) or d in ("", "/"):
+            return 0
+        d = os.path.dirname(d)
 
 
 def go_version_ok(root, path):
@@ -70,7 +91,7 @@ def fix_kex_file(path, text, root=None, assume_openssl35=False):
                 return m.group(0)
             if rid == "haproxy-curves" and "bind" not in text:
                 return m.group(0)
-            new = _prepend_list(rid, g)
+            new = _prepend_list(rid, g, go_minor(root, path) if root is not None else 24)
             if new is None:
                 return m.group(0)
             n += 1
@@ -120,6 +141,15 @@ def fix_pinset(text, ps):
     for b64, hx, key, cn in backups:
         val = b64 if tpin.form == "b64" else (hx.upper() if old.isupper() else hx)
         nl = tmpl.replace(old, val)
+        m = re.search(r"(//|#|<!--|/\*)", nl[nl.index(val) + len(val):])
+        if m:  # keep trailing comments truthful: "// WE1" -> "// GTS Root R1"
+            cut = nl.index(val) + len(val) + m.start()
+            com = nl[cut:]
+            for nm in sorted(tpin.names, key=len, reverse=True):
+                com = com.replace(nm, cn)
+            nl = nl[:cut] + com
+        if re.search(r"^\s*[A-Za-z_][A-Za-z0-9_]*\s*[:=]", tmpl):
+            return text, []  # named constants/object keys: a clone would duplicate the name; report only
         if needs_comma:
             nl = nl.rstrip() + ","
         new_lines.append(nl)

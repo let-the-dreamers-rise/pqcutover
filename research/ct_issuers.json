@@ -1,0 +1,275 @@
+{
+ "sync.memrynote.com": [
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-11-11T23:20:35Z",
+   "not_after": "2027-02-09T23:20:34Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-11T22:45:50Z",
+   "not_after": "2027-02-09T23:42:59Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-11T22:42:52Z",
+   "not_after": "2027-02-09T23:38:59Z"
+  },
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YE1",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-09-13T22:10:03Z",
+   "not_after": "2026-12-12T22:10:02Z"
+  }
+ ],
+ "api.pwnedpasswords.com": [
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-04T05:13:07Z",
+   "not_after": "2027-02-02T06:12:52Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-04T05:12:46Z",
+   "not_after": "2027-02-02T06:11:21Z"
+  },
+  {
+   "issuer": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36",
+   "issuer_spki_b64": "ZSagvDzjltLkewXEBuDxIzpW/dpVw1Juvvmd0hhkzdY=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-01T00:00:00Z",
+   "not_after": "2027-01-25T12:45:00Z"
+  },
+  {
+   "issuer": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36",
+   "issuer_spki_b64": "a9khLOZJxlnJyrxstg/P+seiDCm+Yf3OsrXyFocBaI0=",
+   "issuer_key": "RSA-3072",
+   "latest_not_before": "2026-10-12T00:00:00Z",
+   "not_after": "2027-01-09T09:12:23Z"
+  }
+ ],
+ "api.anthropic.com": [
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-19T18:50:10Z",
+   "not_after": "2027-02-17T19:49:15Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-19T18:49:08Z",
+   "not_after": "2027-02-17T19:47:54Z"
+  },
+  {
+   "issuer": "C=US, O=Amazon, CN=Amazon RSA 2048 S19",
+   "issuer_spki_b64": "2iNfnSA936UJSyvCWJFA92o5xF7gzgyYxVq3xjDb6dE=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-12T04:49:13Z",
+   "not_after": "2027-05-29T05:49:13Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR3",
+   "issuer_spki_b64": "OdSlmQD9NWJh4EbcOHBxkhygPwNSwA9Q91eounfbcoE=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-10-28T20:07:21Z",
+   "not_after": "2027-01-26T21:03:16Z"
+  }
+ ],
+ "api.spaceflightnewsapi.net": [
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-11-17T20:13:04Z",
+   "not_after": "2027-02-15T20:13:03Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-11T22:34:08Z",
+   "not_after": "2027-02-09T23:32:51Z"
+  },
+  {
+   "issuer": "C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 4",
+   "issuer_spki_b64": "GVnjj7fT/Ba+5eIOg04sZme/Dp5rmAa4a9QKbWbHFtA=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-10-04T09:13:13Z",
+   "not_after": "2027-01-02T06:45:20Z"
+  },
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-09-18T21:10:19Z",
+   "not_after": "2026-12-17T21:10:18Z"
+  }
+ ],
+ "supabase.co": [
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-11-19T18:06:36Z",
+   "not_after": "2027-02-17T18:06:35Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-04T04:27:32Z",
+   "not_after": "2027-02-02T05:26:42Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-04T04:26:35Z",
+   "not_after": "2027-02-02T05:25:43Z"
+  }
+ ],
+ "onrender.com": [
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-12-04T08:43:23Z",
+   "not_after": "2027-03-04T08:43:22Z"
+  },
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-12-04T08:30:41Z",
+   "not_after": "2027-03-04T08:30:40Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-19T21:53:13Z",
+   "not_after": "2027-02-17T22:53:10Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-19T21:53:04Z",
+   "not_after": "2027-02-17T22:30:49Z"
+  }
+ ],
+ "api-sandbox.uphold.com": [
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-01T21:14:20Z",
+   "not_after": "2027-01-30T22:14:09Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-01T21:14:02Z",
+   "not_after": "2027-01-30T22:13:47Z"
+  },
+  {
+   "issuer": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36",
+   "issuer_spki_b64": "ZSagvDzjltLkewXEBuDxIzpW/dpVw1Juvvmd0hhkzdY=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-10-01T00:00:00Z",
+   "not_after": "2026-12-27T08:48:23Z"
+  }
+ ],
+ "api.uphold.com": [
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-01T21:14:20Z",
+   "not_after": "2027-01-30T22:14:09Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-01T21:14:02Z",
+   "not_after": "2027-01-30T22:13:47Z"
+  },
+  {
+   "issuer": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36",
+   "issuer_spki_b64": "ZSagvDzjltLkewXEBuDxIzpW/dpVw1Juvvmd0hhkzdY=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-10-01T00:00:00Z",
+   "not_after": "2026-12-27T08:48:23Z"
+  }
+ ],
+ "music-api.gdstudio.xyz": [
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YE1",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-11-14T20:08:46Z",
+   "not_after": "2027-02-12T20:08:45Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-10-23T21:57:38Z",
+   "not_after": "2027-01-21T22:56:14Z"
+  },
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-10-21T04:52:43Z",
+   "not_after": "2027-01-19T04:52:42Z"
+  }
+ ],
+ "lspainel.com": [],
+ "api.openai.com": [
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "issuer_spki_b64": "kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4=",
+   "issuer_key": "EC-P256",
+   "latest_not_before": "2026-11-14T05:25:41Z",
+   "not_after": "2027-02-12T06:25:38Z"
+  },
+  {
+   "issuer": "C=US, O=Google Trust Services, CN=WR1",
+   "issuer_spki_b64": "yDu9og255NN5GEf+Bwa9rTrqFQ0EydZ0r1FCh9TdAW4=",
+   "issuer_key": "RSA-2048",
+   "latest_not_before": "2026-11-14T05:25:31Z",
+   "not_after": "2027-02-12T06:23:05Z"
+  },
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-11-13T22:18:49Z",
+   "not_after": "2027-02-11T22:18:48Z"
+  },
+  {
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "issuer_spki_b64": null,
+   "issuer_key": null,
+   "latest_not_before": "2026-11-13T22:18:09Z",
+   "not_after": "2027-02-11T22:18:08Z"
+  }
+ ]
+}

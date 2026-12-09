@@ -126,16 +126,23 @@ def scan_text(path, text):
     def host_on(p):
         m = HOST_RE.search(lines[p.line - 1])
         return m.group(1).lower() if m else None
-    groups, cur = [], []
-    for p in uniq:
-        h = host_on(p)
-        ch = {host_on(q) for q in cur} - {None}
-        if cur and (p.line - cur[-1].line > GROUP_GAP or (h and ch and h not in ch)):
+    hosted = [p for p in uniq if host_on(p)]
+    groups = []
+    if hosted and len(hosted) == len(uniq):
+        # every pin line names its host (OkHttp .add(host, pin) style): one set per host, file-wide
+        byhost = {}
+        for p in uniq:
+            byhost.setdefault(host_on(p), []).append(p)
+        groups = list(byhost.values())
+    else:
+        cur = []
+        for p in uniq:
+            if cur and p.line - cur[-1].line > GROUP_GAP:
+                groups.append(cur)
+                cur = []
+            cur.append(p)
+        if cur:
             groups.append(cur)
-            cur = []
-        cur.append(p)
-    if cur:
-        groups.append(cur)
     sets = []
     for g in groups:
         if not any(p.key for p in g):
@@ -186,6 +193,9 @@ def classify(ps: PinSet):
     elif p256 and not other and unknown:
         ps.verdict = "review"
         ps.reason = "all CA pins are P-256; the other %d pin(s) are not public CA keys (leaf or private CA?), so the set survives only if those keys are kept" % len(unknown)
+    elif p256 and other and unknown and _operator_gap(ps, distinct_ca | unknown):
+        ps.verdict = "review"
+        ps.reason = "the CA pins will not match after the CA switch (%s); the set survives only if the %d non-CA pin(s) (leaf?) keep their key" % (_operator_gap(ps, distinct_ca | unknown), len(unknown))
     elif p256 and other and _operator_gap(ps, distinct_ca | unknown):
         ps.verdict = "breaks"
         ps.reason = _operator_gap(ps, distinct_ca | unknown)
@@ -198,7 +208,13 @@ def classify(ps: PinSet):
     return ps
 
 
+GTS_FAMILY = {"Google Trust Services LLC", "GlobalSign nv-sa"}
+
+
 def _operator_gap(ps, values):
+    # a non-P-256 pin from an unrelated CA is a real hedge (the host may move there): not a gap
+    if any(p.key != "EC-P256" and not (set(p.owners) & GTS_FAMILY) for p in ps.ca_pins()):
+        return ""
     for p in ps.ca_pins():
         if p.key != "EC-P256":
             continue

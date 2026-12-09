@@ -85,3 +85,11 @@ def test_embedded_pem():
     pem = "-----BEGIN CERTIFICATE-----\n" + "\n".join(re.findall(".{1,64}", base64.b64encode(der).decode())) + "\n-----END CERTIFICATE-----"
     s = one(pem, "certs/pinned.pem")
     assert s.verdict == "breaks" and s.pins[0].form == "pem"
+
+
+def test_fix_rewrites_comment_names():
+    t = 'val pins = arrayOf(\n    "sha256/%s", // WE1\n    "sha256/%s" // GTS Root R4\n)' % (WE1, R4)
+    s = one(t, "A.kt")
+    nt, added = fix.fix_pinset(t, s)
+    assert '"sha256/hxqRlPTu1bMS/0DITB1SSu0vd4u/8l8TjPgfaAp63Gc=", // GTS Root R1' in nt
+    assert one(nt, "A.kt").verdict == "partial"

@@ -49,3 +49,13 @@ def test_node_java():
     assert "ecdhCurve: 'X25519MLKEM768:P-256:X25519'" in nt
     nt, n = fix.fix_kex_file("run.sh", 'java -Djdk.tls.namedGroups="secp256r1,x25519" -jar a.jar')
     assert 'namedGroups="X25519MLKEM768,secp256r1,x25519"' in nt
+
+
+def test_go_nist_only_stays_nist(tmp_path):
+    (tmp_path / "go.mod").write_text("module x\n\ngo 1.26\n")
+    t = 'c := &tls.Config{CurvePreferences: []tls.CurveID{tls.CurveP384, tls.CurveP256}}'
+    nt, n = fix.fix_kex_file("a.go", t, root=str(tmp_path))
+    assert "[]tls.CurveID{tls.SecP384r1MLKEM1024, tls.CurveP384" in nt
+    (tmp_path / "go.mod").write_text("module x\n\ngo 1.24\n")
+    nt, n = fix.fix_kex_file("a.go", t, root=str(tmp_path))
+    assert "tls.X25519MLKEM768, tls.CurveP384" in nt
