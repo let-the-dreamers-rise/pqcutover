@@ -117,24 +117,38 @@ Marketplace listing, partnerships (CAs like GTS/Sectigo, cloud marketplaces, MSS
 90-day plan and 10 example outreach messages (short, human, not salesy).""",
 }
 
-client = anthropic.Anthropic(max_retries=4, timeout=1800.0)
+client = anthropic.Anthropic(max_retries=2, timeout=1800.0)
+# HARD COST CAP. Opus 5.5: $4/M in, $20/M out, cache read $0.20/M, web search $10/1000.
+BUDGET_USD = float(os.environ.get("PQ_BUDGET_USD", "5"))
+SPENT = 0.0
+def cost(u):
+    c = (u.input_tokens*4 + u.output_tokens*20 + (getattr(u,"cache_creation_input_tokens",0) or 0)*5
+         + (getattr(u,"cache_read_input_tokens",0) or 0)*0.2) / 1e6
+    stu = getattr(u, "server_tool_use", None)
+    if stu: c += (getattr(stu, "web_search_requests", 0) or 0) * 0.01
+    return c
 TOOLS = [
-    {"type": "web_search_20260318", "name": "web_search", "max_uses": 40},
-    {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 25},
+    {"type": "web_search_20260318", "name": "web_search", "max_uses": 8},
+    {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 5},
 ]
 
 def run(name, brief):
     today = datetime.date.today().isoformat()
     messages = [{"role": "user", "content": CONTEXT + "\nTASK:\n" + brief + "\n" + RULES.format(today=today)}]
     container = None
-    for attempt in range(12):
-        kwargs = dict(model=MODEL, max_tokens=64000, tools=TOOLS, messages=messages,
+    global SPENT
+    for attempt in range(3):
+        if SPENT >= BUDGET_USD:
+            raise RuntimeError(f"budget cap ${BUDGET_USD} reached")
+        kwargs = dict(model=MODEL, max_tokens=12000, tools=TOOLS, messages=messages,
                       output_config={"effort": "high"},
                       betas=["server-side-fallback-2026-07-01"], fallbacks="default")
         if container:
             kwargs["container"] = container
         with client.beta.messages.stream(**kwargs) as s:
             resp = s.get_final_message()
+        SPENT += cost(resp.usage)
+        print(f"  {name}: spent so far ${SPENT:.2f} of ${BUDGET_USD}", flush=True)
         if getattr(resp, "container", None):
             container = resp.container.id
         if resp.stop_reason == "pause_turn":
@@ -157,12 +171,15 @@ def run(name, brief):
     return f"{name}: done ({resp.stop_reason}), last-call tokens in={u.input_tokens} out={u.output_tokens}"
 
 if __name__ == "__main__":
-    print(f"Running {len(BRIEFS)} research briefs on {MODEL}. This takes 10-30 minutes. Output: {OUT.resolve()}")
-    with cf.ThreadPoolExecutor(max_workers=len(BRIEFS)) as ex:
-        futs = {ex.submit(run, n, b): n for n, b in BRIEFS.items()}
-        for f in cf.as_completed(futs):
-            try:
-                print(f.result(), flush=True)
-            except Exception as e:
-                print(f"{futs[f]}: FAILED {type(e).__name__}: {e}", flush=True)
+    print(f"Running (one at a time) {len(BRIEFS)} research briefs on {MODEL}. Hard cap ${BUDGET_USD}. Output: {OUT.resolve()}")
+    only = sys.argv[2:]  # optional: run only named briefs
+    for n, b in BRIEFS.items():  # one at a time, never parallel
+        if only and n not in only:
+            continue
+        if SPENT >= BUDGET_USD:
+            print(f"STOP: budget ${BUDGET_USD} reached"); break
+        try:
+            print(run(n, b), flush=True)
+        except Exception as e:
+            print(f"{n}: FAILED {type(e).__name__}: {e}", flush=True)
     print("All done. Tell Claude in the thread: research done.")
