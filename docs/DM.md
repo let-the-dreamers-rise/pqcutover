@@ -4,18 +4,20 @@ Who he is, from public profiles: Investment/Operating Partner at Active Capital 
 
 ---
 
-hey Chris, saw your post. i'm building a company around #3
+hey Chris, your #3 is what i'm building
 
-the hook: chrome stops trusting P-256 CA keys in march, and Google is retiring its WE1 intermediate. any app that pins WE1 just stops connecting, and mobile builds already in people's phones can't be fixed. most teams have no idea they're exposed
+dec 2 changed this market. NSA, CISA and the white house said AI labs found weaknesses in crypto we use today, and Amazon, Google, Apple, Microsoft, OpenAI and Anthropic all told everyone to migrate asap. a day later chrome said it stops trusting P-256 CAs on march 15. crypto used to change once a decade. now it can break with a few weeks notice, and every company has it hardcoded everywhere
 
-i scanned all of github for it. 47 repos pin WE1 with only GTS Root R4 as backup, which doesn't cover the RSA chains GTS is issuing now, including brave's payments backend and bitpay's wallet. i've already opened the fixes:
+i'm building the layer that makes that a config change. it finds every piece of crypto across a company's repos, certs and endpoints, opens tested PRs that fix it, and moves algorithm choices into one policy file so the next break is a one line edit, not a 2 year project. the US federal PQC memo literally requires that (algorithms "in external configuration files, not compiled into the binary")
+
+it already works on real code. i scanned all of github for the chrome cutoff: 385 repos pin the affected CA keys, 22 production apps will just stop connecting. fixes are already open on brave's payments backend and bitpay's wallet:
 github.com/brave-intl/bat-go/pull/3250
 github.com/bitpay/bitpay-app/pull/2576
 
-the product finds this across a company's repos, opens the fix PRs, and moves their crypto settings into one config file so the next migration is a config change, not a rewrite. free scanner to get in the door, paid per org for continuous monitoring and auto PRs. the march deadline is the wedge, the ongoing PQ migration is the business
+the funded players (QIZ just raised $36M, Q.security $11.5M) find problems and file tickets. nobody ships the fix. i want to be the company that actually migrates the world's code, starting with the march 15 cliff, then ML-KEM, then signatures before the 2030 deadlines
 
-working version is live: github.com/let-the-dreamers-rise/pqcutover
+open source: github.com/let-the-dreamers-rise/pqcutover
 
-raising a small pre-seed. would love 15 min if this is the kind of thing you meant
+raising a small pre-seed. would love 15 min
 
 Ashwin
