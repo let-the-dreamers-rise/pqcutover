@@ -1,6 +1,7 @@
 # Opens the three backup-pin PRs from your GitHub account. Needs git and gh (logged in).
 $ErrorActionPreference = "Stop"
-$base = "https://raw.githubusercontent.com/let-the-dreamers-rise/pqcutover/main/upstream"
+# files are fetched with your gh login, so this works while the repo is still private
+function Get-Up($path, $out) { gh api "repos/let-the-dreamers-rise/pqcutover/contents/upstream/$path" -H "Accept: application/vnd.github.raw" | Out-File -FilePath $out -Encoding utf8NoBOM }
 $work = Join-Path $env:TEMP ("pqcutover-prs-" + (Get-Date -Format "yyyyMMddHHmmss"))
 New-Item -ItemType Directory -Force $work | Out-Null
 Set-Location $work
@@ -19,8 +20,9 @@ foreach ($p in $prs) {
   Set-Location $name
   git remote add fork "https://github.com/$me/$name"
   git checkout -b pq-backup-pins
-  Invoke-WebRequest "$base/$($p.patch)" -OutFile "$work\$name.patch"
-  Invoke-WebRequest "$base/$($p.body)" -OutFile "$work\$name.md"
+  gh api "repos/let-the-dreamers-rise/pqcutover/contents/upstream/$($p.patch)" -H "Accept: application/vnd.github.raw" > "$work\$name.patch.tmp"
+  [IO.File]::WriteAllText("$work\$name.patch", ((Get-Content -Raw "$work\$name.patch.tmp") -replace "`r`n", "`n"))
+  gh api "repos/let-the-dreamers-rise/pqcutover/contents/upstream/$($p.body)" -H "Accept: application/vnd.github.raw" > "$work\$name.md"
   git apply "$work\$name.patch"
   git add -A
   git commit -m $p.title
