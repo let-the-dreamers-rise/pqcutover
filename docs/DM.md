@@ -14,6 +14,8 @@ it already works on real code. i scanned all of github for the chrome cutoff: 38
 github.com/brave-intl/bat-go/pull/3250
 github.com/bitpay/bitpay-app/pull/2576
 
+the bigger play is the model. every fix we ship comes with a machine check (it compiles, tests pass, the TLS handshake actually negotiates the new algorithm, the pin resolves against every public CA key). that's a verifier, which means every migration becomes training data and a reward signal. over time that trains a specialist crypto-migration agent that gets better with every PR merged. AI just showed it can break crypto, so the thing that fixes crypto at the speed AI breaks it has to be AI too, and the data to train it doesn't exist yet. we're building it
+
 the funded players (QIZ just raised $36M, Q.security $11.5M) find problems and file tickets. nobody ships the fix. i want to be the company that actually migrates the world's code, starting with the march 15 cliff, then ML-KEM, then signatures before the 2030 deadlines
 
 open source: github.com/let-the-dreamers-rise/pqcutover
