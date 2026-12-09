@@ -13,7 +13,7 @@ pqcutover is a deterministic engine (open source, CI green):
 - writes the fix in the file's own syntax and re-checks it
 - moves hardcoded TLS groups into a policy file. Changing one line in it moved a Go service to ML-KEM-1024 with zero code changes.
 
-I scanned GitHub for all 398 P-256 CA keys. 47 repos pin WE1 + GTS Root R4 as their "backup", and R4 is on the wrong side of the switch. PRs are going out to Brave's payments backend, BitPay's wallet and others.
+I scanned GitHub for all 398 P-256 CA keys. 47 repos pin WE1 + GTS Root R4 as their "backup", and R4 is on the wrong side of the switch. PRs are open on Brave's payments backend (github.com/brave-intl/bat-go/pull/3250), BitPay's wallet (github.com/bitpay/bitpay-app/pull/2576) and Password-Monitor (github.com/StellarSand/Password-Monitor/pull/4).
 
 Product: a GitHub App that sells per org.
 
