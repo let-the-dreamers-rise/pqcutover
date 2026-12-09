@@ -4,20 +4,18 @@ Who he is, from public profiles: Investment/Operating Partner at Active Capital 
 
 ---
 
-hey Chris, saw your post. working on #3
+hey Chris, saw your post. i'm building a company around #3
 
-one thing i found while digging into the chrome P-256 change: a bunch of apps pin Google's WE1 intermediate. Google is retiring WE1 and moving to RSA, so those apps just stop connecting, and mobile builds already out there can't be fixed
+the hook: chrome stops trusting P-256 CA keys in march, and Google is retiring its WE1 intermediate. any app that pins WE1 just stops connecting, and mobile builds already in people's phones can't be fixed. most teams have no idea they're exposed
 
-so i wrote a scanner that checks every pinned key in a repo against all 2,446 public CA keys and writes the fix. ran it on all of github: 47 repos pin WE1 with GTS Root R4 as backup, and R4 won't help them either
-
-opened PRs on a few, brave's payments backend and bitpay's wallet:
+i scanned all of github for it. 47 repos pin WE1 with a backup that won't save them either, including brave's payments backend and bitpay's wallet. i've already opened the fixes:
 github.com/brave-intl/bat-go/pull/3250
 github.com/bitpay/bitpay-app/pull/2576
 
-it also pulls hardcoded TLS settings out into a config file, so moving to stronger post quantum crypto later is a one line change
+the product finds this across a company's repos, opens the fix PRs, and moves their crypto settings into one config file so the next migration is a config change, not a rewrite. free scanner to get in the door, paid per org for continuous monitoring and auto PRs. the march deadline is the wedge, the ongoing PQ migration is the business
 
-code is open: github.com/let-the-dreamers-rise/pqcutover
+working version is live: github.com/let-the-dreamers-rise/pqcutover
 
-would love 15 min if this is close to what you meant
+raising a small pre-seed. would love 15 min if this is the kind of thing you meant
 
 Ashwin
