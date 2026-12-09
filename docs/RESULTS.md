@@ -53,7 +53,7 @@ Test, docs and example paths are excluded. Each verdict is a count of pin sets; 
 **The surprising pattern**
 - 57 pin sets in 47 repos use exactly WE1 plus GTS Root R4 as their CA pins. Most label R4 as "the backup".
 - On 3 Dec 2026, GTS said it will revoke all its P-256 intermediates. It also said it has paused ECDSA issuance until P-384 intermediates exist, and its RSA chains run under GTS Root R1.
-- So the backup most developers chose sits on the wrong side of the switch.
+- So the backup most developers chose sits on the wrong side of the switch for as long as GTS issues RSA/R1 by default (the default since 3 Dec 2026). If GTS later issues from new P-384 intermediates under R4, those pins would validate again.
 - CT logs (Cert Spotter, 9 Dec) show Cloudflare already issues WE1, WR1 and Let's Encrypt certificates side by side for the pinned hosts. Those hosts are `api.openai.com`, `api.anthropic.com`, `supabase.co`, `onrender.com`, `api.pwnedpasswords.com` and `api.uphold.com` (`research/ct_issuers.json`).
 
 ## 2. Fixes prepared (not yet opened; each needs Ash's account)

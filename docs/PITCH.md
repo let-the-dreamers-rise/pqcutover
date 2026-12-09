@@ -14,7 +14,7 @@ pqcutover is a deterministic engine that finds hardcoded classical crypto, fixes
 
 ## Proof (measured 8–9 Dec)
 - I searched GitHub for all 398 P-256 CA keys and found 759 pin hits in 385 repos.
-- **57 pin sets in 47 repos pin exactly WE1 plus GTS Root R4**, usually labelled "R4 = backup". GTS's near-term chains are RSA under R1, so that backup is on the wrong side of the switch.
+- **57 pin sets in 47 repos pin exactly WE1 plus GTS Root R4**, usually labelled "R4 = backup". GTS's near-term chains are RSA under R1, so that backup is on the wrong side of the switch. (Caveat: if GTS later issues from new P-384 intermediates under R4, R4 pins validate again; the break is the RSA/R1 period, which is the default now.)
 - I hand-checked all 25 `breaks` verdicts in production code: 22 are real.
 - Fixes are ready for Brave's bat-go (the Uphold payments client pins only WE1, and Brave has hotfixed that pin at least six times since 2020), BitPay's wallet app, and a 124-star HIBP client. The bat-go fix includes a test.
 - I ran the key-exchange fixer on 5 real Go repos (dex, storj, decred, roadrunner, gatewayd); 4 compiled cleanly and 1 was not re-checked.

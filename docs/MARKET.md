@@ -2,6 +2,30 @@
 
 Every claim has a source link. "Inference" marks my own reasoning.
 
+## 0. Update 10 Dec: the news that changes the picture
+
+- **2 Dec 2026, ONCD + NSA + CISA joint statement:** US "SI companies" (frontier AI labs) disclosed discoveries that "impact the security of some cryptography currently in use". The agencies say this is not an immediate, widespread threat, but ask industry to "expeditiously upgrade" ([whitehouse.gov](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)).
+- **Same day:** Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle back that guidance and urge migration "as soon as possible" ([anthropic.com](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)).
+- **The next day:** Chrome announced the P-256 CA distrust, and GTS switched default issuance to RSA/R1.
+- **Reported, not verified by me:**
+  - NSA told national-security-system owners to "immediately accelerate".
+  - Cloudflare pulled its full-PQ target from 2029 to end of 2027 ([postquantum.com](https://postquantum.com/security-pqc/nsa-post-quantum-advisory/), [keytos](https://www.keytos.io/blog/pki/chrome-p256-distrust-post-quantum/)).
+
+What this means (inference): "why now" is no longer "a quantum computer around 2030". It is now "the algorithms may move again with little notice". That makes the crypto-agility layer (change algorithms by config) the core of the product, not a bonus.
+
+Other facts from your two research reports (research/02, research/05):
+- **M-26-15 App. A §5** says algorithm choice "must be specified in external configuration files, not compiled into the application binary". That is word for word what pqcutover's policy layer does.
+- **PCI DSS 4.0.1 Req. 12.3.3** (in force since 31 Mar 2025) requires an up-to-date cipher-suite/protocol inventory, reviewed yearly. It is the only private-sector crypto-inventory rule that is already in force and audited. Every card-handling fintech already has an auditor asking for it, which makes it recurring revenue.
+- **CNSA 2.0:** all new national-security acquisitions must be compliant from 1 Jan 2027. Lead demos with P-384 + ML-KEM-1024 (SecP384r1MLKEM1024), not X25519MLKEM768.
+- **Market sizing:** analyst estimates disagree. MarketsandMarkets puts PQC at $0.6B in 2026, growing to $3.8B by 2031. Federal civilian migration alone is ~$7.1B over 2025-2035 (ONCD).
+- **Pricing:** comparable dev-security tools charge $19-50 per developer per month, with enterprise medians of $35-70k/yr. Bots that only open PRs get compared to $0 (Dependabot, Renovate), so the money is in inventory, policy and audit evidence. Proposed:
+  - Free for public repos.
+  - Team $400/mo flat per org.
+  - Business $1,200/mo.
+  - Enterprise from $24k/yr.
+  - One-off "pin emergency fix" at $2,500 until March.
+- **Investor question to prepare for:** we searched 398 P-256 CA hashes, but Chrome counts ~333 P-256 CA certs. The difference is cross-certs plus CAs that are expired or not trusted by Chrome. Have that answer ready.
+
 ## 1. Why now
 
 Three clocks are running at the same time.
@@ -49,7 +73,7 @@ A GitHub/GitLab App that does three things:
 
 - **Wedge (now to Mar 2027).** The P-256 pin cliff. The deadline is hard, the failure is a total outage, nobody else automates it, and pqcutover already finds and fixes it. Proof so far:
   - 22 real broken pin sets on GitHub.
-  - 47 repos with the wrong backup pin.
+  - 47 repos whose only backup (GTS Root R4) misses the RSA/R1 chains GTS issues now. If GTS later issues from new P-384 intermediates under R4, those pins would work again, so the risk is the gap until then.
   - PRs open at Brave and BitPay.
 - **Expansion (2027-2030).**
   - CBOM exports that match CISA's minimum elements, for federal contractors under the FAR rule.

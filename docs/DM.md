@@ -8,7 +8,7 @@ hey Chris, saw your post. i'm building a company around #3
 
 the hook: chrome stops trusting P-256 CA keys in march, and Google is retiring its WE1 intermediate. any app that pins WE1 just stops connecting, and mobile builds already in people's phones can't be fixed. most teams have no idea they're exposed
 
-i scanned all of github for it. 47 repos pin WE1 with a backup that won't save them either, including brave's payments backend and bitpay's wallet. i've already opened the fixes:
+i scanned all of github for it. 47 repos pin WE1 with only GTS Root R4 as backup, which doesn't cover the RSA chains GTS is issuing now, including brave's payments backend and bitpay's wallet. i've already opened the fixes:
 github.com/brave-intl/bat-go/pull/3250
 github.com/bitpay/bitpay-app/pull/2576
 
