@@ -1,8 +1,0 @@
-//go:build !go1.25
-
-package cryptopolicy
-
-import "crypto/tls"
-
-// ConnectionState.CurveID exists from Go 1.25; older toolchains only check the handshake works.
-func negotiated(c *tls.Conn) tls.CurveID { return 0 }

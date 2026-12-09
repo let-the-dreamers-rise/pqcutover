@@ -1,16 +1,22 @@
-# DM draft (for the investor's thread on #3, automated PQ migration)
+# DM to Chris Saum (@christophersaum), replying to his "3 things I'm looking to invest in" post, #3
 
-Hi! Your #3 is the one I'm building.
+Who he is, from public profiles: Investment/Operating Partner at Active Capital (Austin), which writes pre-seed and seed B2B SaaS checks of about $750K. Listed portfolio includes Living Security, ProsperOps, Finmark and Founderpath. Sources: signal.nfx.com/investors/christopher-saum and mercury.com/investor-database/chris-saum. The X handle comes from both profiles; check it matches the account that posted before sending.
 
-Chrome's P-256 CA cutoff (15 March) has a failure nobody is scanning for: apps that *pinned* a P-256 CA key. When GTS swaps its chains, those apps hard-fail, and a shipped app can't be patched.
+---
 
-I built pqcutover, a deterministic engine that:
-- resolves every pin in a codebase against all 2,446 public CA keys,
-- writes the fix in the file's own syntax and re-checks it,
-- moves hardcoded TLS groups into a policy file. Swapping that file moved a Go service to ML-KEM-1024 with zero code changes.
+Hi Chris, I'm building your #3.
 
-I searched GitHub for all 398 P-256 CA keys. 47 repos pin WE1 plus GTS Root R4 as their "backup", which is on the wrong side of the GTS switch. Fixes are ready for Brave's payments backend, BitPay's wallet and others.
+You flagged Chrome's P-256 cutoff. There's a failure under it nobody scans for: apps that *pin* a P-256 CA key. Google's CA is retiring WE1 and moving to RSA chains, so those apps hard-fail, and a shipped app binary can't be patched.
 
-One-pager plus code: <repo link>. 15 minutes this week?
+pqcutover is a deterministic engine (open source, CI green):
+- resolves every pin in a codebase against all 2,446 public CA keys
+- writes the fix in the file's own syntax and re-checks it
+- moves hardcoded TLS groups into a policy file. Changing one line in it moved a Go service to ML-KEM-1024 with zero code changes.
+
+I scanned GitHub for all 398 P-256 CA keys. 47 repos pin WE1 + GTS Root R4 as their "backup", and R4 is on the wrong side of the switch. PRs are going out to Brave's payments backend, BitPay's wallet and others.
+
+Product: a GitHub App that sells per org.
+
+Repo and one-pager: github.com/let-the-dreamers-rise/pqcutover (docs/PITCH.md). Worth 15 minutes?
 
 — Ashwin

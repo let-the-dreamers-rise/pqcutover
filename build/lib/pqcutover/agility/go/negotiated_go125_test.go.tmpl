@@ -1,7 +1,0 @@
-//go:build go1.25
-
-package cryptopolicy
-
-import "crypto/tls"
-
-func negotiated(c *tls.Conn) tls.CurveID { return c.ConnectionState().CurveID }

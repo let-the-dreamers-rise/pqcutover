@@ -29,6 +29,10 @@ I gave a general model the bat-go file blind. It spotted the fragile pin but sai
 - Key-exchange PRs are already a commodity: about 485 open on GitHub.
 - The gaps are clients that break on CA changes, and leaving a policy layer behind instead of a one-off PR.
 
+## Business model
+- **Free tier:** a GitHub Action that uploads SARIF and fails CI on a pin set that `breaks`. This is the wedge before 15 March.
+- **Paid tier:** a GitHub App priced per org. It runs continuous scans across every repo, the APK/IPA, and the live endpoints. It opens the fix PRs and owns the policy layer. Buyers are mobile, fintech and platform-security teams. That is B2B SaaS with a forcing date: Chrome on 15 Mar 2027, Windows on 23 Feb 2027, then the CNSA 2.0 and NIST 2030/2035 deadlines.
+
 ## Next 8 weeks
 1. Get the first fixes merged upstream.
 2. Scan app binaries (APK/IPA) for pins, since most production pins never reach GitHub.
