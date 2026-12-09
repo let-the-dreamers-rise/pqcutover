@@ -4,19 +4,20 @@ Who he is, from public profiles: Investment/Operating Partner at Active Capital 
 
 ---
 
-Hi Chris, I'm building your #3.
+hey Chris, saw your post. working on #3
 
-You flagged Chrome's P-256 cutoff. There's a failure under it nobody scans for: apps that *pin* a P-256 CA key. Google's CA is retiring WE1 and moving to RSA chains, so those apps hard-fail, and a shipped app binary can't be patched.
+one thing i found while digging into the chrome P-256 change: a bunch of apps pin Google's WE1 intermediate. Google is retiring WE1 and moving to RSA, so those apps just stop connecting, and mobile builds already out there can't be fixed
 
-pqcutover is a deterministic engine (open source, CI green):
-- resolves every pin in a codebase against all 2,446 public CA keys
-- writes the fix in the file's own syntax and re-checks it
-- moves hardcoded TLS groups into a policy file. Changing one line in it moved a Go service to ML-KEM-1024 with zero code changes.
+so i wrote a scanner that checks every pinned key in a repo against all 2,446 public CA keys and writes the fix. ran it on all of github: 47 repos pin WE1 with GTS Root R4 as backup, and R4 won't help them either
 
-I scanned GitHub for all 398 P-256 CA keys. 47 repos pin WE1 + GTS Root R4 as their "backup", and R4 is on the wrong side of the switch. PRs are open on Brave's payments backend (github.com/brave-intl/bat-go/pull/3250), BitPay's wallet (github.com/bitpay/bitpay-app/pull/2576) and Password-Monitor (github.com/StellarSand/Password-Monitor/pull/4).
+opened PRs on a few, brave's payments backend and bitpay's wallet:
+github.com/brave-intl/bat-go/pull/3250
+github.com/bitpay/bitpay-app/pull/2576
 
-Product: a GitHub App that sells per org.
+it also pulls hardcoded TLS settings out into a config file, so moving to stronger post quantum crypto later is a one line change
 
-Repo and one-pager: github.com/let-the-dreamers-rise/pqcutover (docs/PITCH.md). Worth 15 minutes?
+code is open: github.com/let-the-dreamers-rise/pqcutover
 
-— Ashwin
+would love 15 min if this is close to what you meant
+
+Ashwin
