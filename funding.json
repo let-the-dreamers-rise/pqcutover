@@ -1,0 +1,53 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Ashwin Goyal",
+    "email": "letthedreamersrise@gmail.com",
+    "description": "Open source developer from Navi Mumbai, India. I write test harnesses that run real implementations against their own specification, then send the fixes upstream. Merged so far: aaif-goose/goose#14059 (hidden text in AI agent tool definitions reached the model), bitcoin/bips#2273 (two bugs in the BIP-360 reference code), x402-foundation/x402#3674 (signed transactions were re-encoded), tetherto/wdk-wallet-btc#141, KyberNetwork/kyberswap-dex-lib#1879 and ethereum/clear-signing-erc7730-registry#3141 (a wallet screen that did not show the full amount). I use AI tools heavily and disclose it; every finding is confirmed by running the real code. Portfolio: https://ashwin-goyal-portfolio.vercel.app/",
+    "webpageUrl": {
+      "url": "https://github.com/let-the-dreamers-rise/pqcutover",
+      "wellKnown": "https://github.com/let-the-dreamers-rise/pqcutover/blob/main/.well-known/funding-manifest-urls"
+    }
+  },
+  "projects": [
+    {
+      "guid": "pqcutover",
+      "name": "pqcutover",
+      "description": "Finds and fixes hardcoded certificate pins that will stop working when browsers and certificate authorities drop ECDSA P-256 CA keys. Chrome stops trusting them on 15 March 2027. A GitHub-wide search on 8-9 December 2026 covered 398 such keys and found 759 hits in 385 repositories. 25 production pin sets were flagged as breaking; I read each one and 22 were real. Three fixes are open upstream (brave-intl/bat-go#3250, bitpay/bitpay-app#2576, StellarSand/Password-Monitor#4) and none is merged yet. A scan of 20 Indian-origin open source projects on 22 December 2026 found no affected pins. It is a new tool: I know of no outside users yet. Existing post-quantum tools mostly change key exchange or report on inventory; this one resolves pinned CA keys and writes the fix.",
+      "webpageUrl": {
+        "url": "https://github.com/let-the-dreamers-rise/pqcutover",
+        "wellKnown": "https://github.com/let-the-dreamers-rise/pqcutover/blob/main/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/let-the-dreamers-rise/pqcutover",
+        "wellKnown": "https://github.com/let-the-dreamers-rise/pqcutover/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": ["spdx:Apache-2.0"],
+      "tags": ["security", "cryptography", "tls", "developer-tools"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "description": "Bank transfer to an Indian account. Please email for details."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "upstream-fellowship",
+        "status": "active",
+        "name": "Upstream security fixes, 3 months",
+        "description": "A fellowship for upstream work, about 12 hours a week. Month 1: send tested fixes, or an issue where a fix is not possible, to every maintained open source repository among the 22 real cases, before the 15 March 2027 cutoff. Month 2: run my test harnesses on at least 5 Indian-origin projects, report bugs privately where needed, and send fixes. Month 3: follow reviews through and publish a guide on testing your own project this way. Targets: 15 fixes or issues filed, 6 merged, at least 2 of them in Indian-origin projects. One public update a month on the FOSS United forum, including what failed.",
+        "amount": 150000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": ["bank"]
+      }
+    ]
+  }
+}
