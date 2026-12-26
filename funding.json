@@ -42,7 +42,7 @@
         "guid": "upstream-fellowship",
         "status": "active",
         "name": "Upstream security fixes, 3 months",
-        "description": "A fellowship for upstream work, about 12 hours a week. Month 1: send tested fixes, or an issue where a fix is not possible, to every maintained open source repository among the 22 real cases, before the 15 March 2027 cutoff. Month 2: run my test harnesses on at least 5 Indian-origin projects, report bugs privately where needed, and send fixes. Month 3: follow reviews through and publish a guide on testing your own project this way. Targets: 15 fixes or issues filed, 6 merged, at least 2 of them in Indian-origin projects. One public update a month on the FOSS United forum, including what failed.",
+        "description": "Upstream security work, about 12 hours a week. Month 1: send a tested fix or an issue to every maintained repo among the 22 real cases, before the 15 March 2027 cutoff. Month 2: run my test harnesses on 5 Indian-origin projects, report bugs privately where needed, send fixes. Month 3: follow reviews through and publish a testing guide. Targets: 15 fixes or issues filed, 6 merged, at least 2 in Indian-origin projects. A public update every month on the FOSS United forum, including what failed.",
         "amount": 150000,
         "currency": "INR",
         "frequency": "one-time",
